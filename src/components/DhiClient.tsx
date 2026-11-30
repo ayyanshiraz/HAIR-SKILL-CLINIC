@@ -177,7 +177,7 @@ export default function DhiClient() {
                   Comprehensive Guide to Direct Hair Implantation
                 </h2>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
-                  Many people discover a DHI Hair Transplant in Lahore when they start searching for a method that feels gentler more controlled and more focused on natural angles. DHI often appears in headlines beside promises of no incisions fast healing and perfect density which can leave patients confused. At Hair Skill Clinic our job is to cut through the noise and give you a clear explanation of what a DHI hair transplant in Pakistan can truly deliver and when it is the right choice for you.
+                  Many people discover a DHI Hair Transplant in Lahore when they start searching for a method that feels gentler more controlled and more focused on natural angles. DHI often appears in headlines beside promises of no incisions fast healing and perfect density which can leave patients confused. At Hair Skill Clinic our job is to cut through the noise and give you a clear explanation of what a DHI hair transplant in Lahore can truly deliver and when it is the right choice for you.
                 </p>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
                   DHI is not magic. It is a technique built around the DHI Choi pen technique which helps your surgeon place each graft with refined depth and direction without creating channels first. This can support softer hairlines clean transitions and smoother blending in areas where precision matters most. Patients searching for a DHI hair transplant in Lahore usually want exactly that: natural detail not overpromised density.
@@ -196,7 +196,7 @@ export default function DhiClient() {
                   Rediscover Your Hair. Rediscover Your Confidence.
                 </h2>
                 <h3 className="text-lg sm:text-xl font-extrabold text-[#772424]">
-                  DHI Hair Transplant in Pakistan at Hair Skill Clinic
+                  DHI Hair Transplant in Lahore at Hair Skill Clinic
                 </h3>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
                   If you want a natural looking result that blends seamlessly with your existing hair DHI can be the right choice. At Hair Skill Clinic DHI is performed only by experienced surgeons who understand the balance between precision density and long term donor health. You feel guided supported and fully informed from the first message to your last follow up. If you are looking for the best DHI hair transplant clinic near me our team is ready to assist you.

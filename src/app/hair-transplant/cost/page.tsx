@@ -3,13 +3,13 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Hair Transplant Cost in Lahore (2026) | Transparent FUE & DHI Prices",
-  description: "Find the exact hair transplant cost in Lahore at Hair Skill Clinic. Motorized FUE with DHI starts from 60,000 PKR. No hidden charges, PMC verified surgeons.",
+  description: "Understand hair transplant cost in Lahore: FUE and DHI price factors, graft counts and what is included. Get a personal quote after a scalp check.",
   alternates: {
     canonical: "https://www.hairskill.com/hair-transplant/cost",
   },
   openGraph: {
-    title: "Hair Transplant Cost in Lahore (2026)",
-    description: "Understand what drives hair transplant pricing in Lahore. Motorized FUE with DHI starts from 60,000 PKR.",
+    title: "Hair Transplant Cost in Lahore (2026) | Transparent FUE & DHI Prices",
+    description: "Understand hair transplant cost in Lahore: FUE and DHI price factors, graft counts and what is included. Get a personal quote after a scalp check.",
     url: "https://www.hairskill.com/hair-transplant/cost",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

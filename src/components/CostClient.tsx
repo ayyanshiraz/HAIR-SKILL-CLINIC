@@ -25,7 +25,7 @@ export default function CostClient() {
           </div>
           
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-black text-gray-900 tracking-tight text-center md:text-left leading-tight">
-            Tailored Treatment Plans.<br className="hidden md:block"/>
+            Hair Transplant Cost in Lahore.<br className="hidden md:block"/>
             <span className="text-[#772424]">Consultation-Based Pricing.</span>
           </h1>
           <p className="mt-6 text-gray-600 text-base sm:text-lg max-w-2xl font-medium text-center md:text-left">

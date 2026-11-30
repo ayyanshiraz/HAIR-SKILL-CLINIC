@@ -45,6 +45,15 @@ export default function TreatmentsStage() {
     },
   ];
 
+  // Core money pages linked directly from homepage for crawl discovery and internal authority
+  const coreServices = [
+    { label: "DHI Hair Transplant in Lahore", href: "/hair-transplant/treatments/dhi" },
+    { label: "PRP Hair Treatment in Lahore", href: "/hair-transplant/treatments/prp-hair-treatment" },
+    { label: "Hair Patch & Hair Unit Price in Lahore", href: "/hair-unit" },
+    { label: "Hair Transplant Cost in Lahore", href: "/hair-transplant/cost" },
+    { label: "All Hair Transplant Procedures", href: "/hair-transplant" },
+  ];
+
   return (
     <div className={`w-full bg-white py-24 relative z-20`}>
       <div className={`max-w-[1200px] mx-auto px-6 sm:px-8 relative`}>
@@ -110,6 +119,24 @@ export default function TreatmentsStage() {
               </motion.div>
             </Link>
           ))}
+        </div>
+
+        {/* Direct internal links to key commercial service and pricing pages */}
+        <div className="mt-14 pt-10 border-t border-gray-100 text-center">
+          <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-5">
+            Explore Core Services &amp; Pricing in Lahore
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            {coreServices.map((service) => (
+              <Link
+                key={service.href}
+                href={service.href}
+                className="px-5 py-2.5 rounded-full border border-[#772424]/25 bg-[#772424]/5 text-[#772424] hover:bg-[#772424] hover:text-white text-sm font-semibold transition-colors"
+              >
+                {service.label}
+              </Link>
+            ))}
+          </div>
         </div>
 
       </div>

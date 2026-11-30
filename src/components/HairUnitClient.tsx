@@ -100,7 +100,7 @@ export default function HairUnitClient({
               <span className="text-[#772424]">Hair Systems & Hair Units Lahore</span>
             </div>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#772424] mb-3 tracking-tight">
-              Hair Unit Price in Lahore & Non-Surgical Hair Systems
+              Hair Patch & Hair Unit Price in Lahore
             </h1>
             <p className="text-base sm:text-lg text-gray-600 max-w-2xl leading-relaxed">
               Explore natural human hair systems, MGM hair system designs, and custom French lace units at Hair Skill Clinic Lahore. Instant volume, zero downtime, and undetectable hairlines.

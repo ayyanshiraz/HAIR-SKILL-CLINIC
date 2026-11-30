@@ -4,8 +4,8 @@ import dynamic from "next/dynamic";
 const PrpClient = dynamic(() => import("../../../../components/PrpClient"));
 
 export const metadata: Metadata = {
-  title: "PRP Hair Treatment & Therapy in Lahore | Hair Skill",
-  description: "Stop active hair shedding with advanced PRP hair treatment in Lahore. We use high-concentration Platelet-Rich Plasma injections to nourish weak follicles.",
+  title: "PRP Hair Treatment in Lahore: Cost & Sessions | Hair Skill",
+  description: "PRP hair treatment in Lahore: how many sessions you need, cost, results timeline and who it suits. Book a scalp check at Hair Skill.",
   keywords: [
     "PRP Hair Treatment Lahore",
     "Platelet Rich Plasma Lahore",
@@ -17,8 +17,8 @@ export const metadata: Metadata = {
     canonical: "https://www.hairskill.com/hair-transplant/treatments/prp-hair-treatment",
   },
   openGraph: {
-    title: "PRP Hair Treatment & Therapy in Lahore | Hair Skill",
-    description: "Stop active hair shedding with advanced PRP hair treatment in Lahore. We use high-concentration Platelet-Rich Plasma injections to nourish weak follicles.",
+    title: "PRP Hair Treatment in Lahore: Cost & Sessions | Hair Skill",
+    description: "PRP hair treatment in Lahore: how many sessions you need, cost, results timeline and who it suits. Book a scalp check at Hair Skill.",
     url: "https://www.hairskill.com/hair-transplant/treatments/prp-hair-treatment",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

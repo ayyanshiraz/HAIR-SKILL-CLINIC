@@ -4,22 +4,14 @@ import dynamic from "next/dynamic";
 const HairUnitClient = dynamic(() => import("../../components/HairUnitClient"));
 
 export const metadata: Metadata = {
-  title: "Hair Units & Non-Surgical Wigs in Lahore | Hair Skill",
-  description: "Get premium hair units and non-surgical hair systems in Lahore. Browse our front lace patches, wig tapes, glues, and care products.",
-  keywords: [
-    "Hair Units Lahore",
-    "Non Surgical Hair System",
-    "Mens Hair Wigs Lahore",
-    "Hair Patches Lahore",
-    "Wig Tapes and Glues",
-    "Hair Skill Clinic Lahore"
-  ],
+  title: "Hair Patch & Hair Unit Price in Lahore | Hair Skill",
+  description: "Front lace hair patches and non-surgical hair units for men in Lahore, plus wig tapes, glues and care products. Visit us in Gulberg III.",
   alternates: {
     canonical: "https://www.hairskill.com/hair-unit",
   },
   openGraph: {
-    title: "Hair Units & Non-Surgical Wigs in Lahore | Hair Skill",
-    description: "Get premium hair units and non-surgical hair systems in Lahore. Browse our front lace patches, wig tapes, glues, and care products.",
+    title: "Hair Patch & Hair Unit Price in Lahore | Hair Skill",
+    description: "Front lace hair patches and non-surgical hair units for men in Lahore, plus wig tapes, glues and care products. Visit us in Gulberg III.",
     url: "https://www.hairskill.com/hair-unit",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

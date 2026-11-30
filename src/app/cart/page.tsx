@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
+// Load cart client component on server and client without extra flags
 const CartClient = dynamic(() => import("../../components/CartClient"));
 
 export const metadata: Metadata = {
   title: "Treatment Cart & Secure Booking | Hair Skill Clinic Lahore",
-  description: "Review your selected hair transplant and scalp treatment bookings at Hair Skill Clinic Lahore. Proceed to a secure checkout for your hair restoration journey.",
-  alternates: {
-    canonical: "https://www.hairskill.com/cart",
-  },
-  robots: { 
-    index: false, 
-    follow: true 
+  description:
+    "Review your selected hair transplant and scalp treatment bookings at Hair Skill Clinic Lahore. Proceed to a secure checkout for your hair restoration journey.",
+  robots: {
+    index: false,
+    follow: false,
   },
   openGraph: {
     title: "Treatment Cart & Secure Booking - Hair Skill Clinic",
-    description: "Review your selected hair transplant and scalp treatment bookings at Hair Skill Clinic Lahore. Proceed to a secure checkout for your hair restoration journey.",
+    description:
+      "Review your selected hair transplant and scalp treatment bookings at Hair Skill Clinic Lahore. Proceed to a secure checkout for your hair restoration journey.",
     url: "https://www.hairskill.com/cart",
     siteName: "Hair Skill Clinic",
     images: [

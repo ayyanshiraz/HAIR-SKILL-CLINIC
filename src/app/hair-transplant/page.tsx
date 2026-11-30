@@ -4,8 +4,8 @@ import dynamic from "next/dynamic";
 const HairTransplantClient = dynamic(() => import("../../components/HairTransplantClient"));
 
 export const metadata: Metadata = {
-  title: "Best Hair Transplant in Lahore | FUE & DHI | Hair Skill",
-  description: "Looking for the best hair transplant in Lahore? We offer seamless FUE, DHI, and Unshaven techniques with natural hairlines and maximum graft survival.",
+  title: "Hair Transplant in Lahore: FUE, DHI & Unshaven | Hair Skill",
+  description: "Compare FUE, DHI and unshaven hair transplant in Lahore, with graft planning, recovery timelines and costs. Book a surgeon-led consultation.",
   keywords: [
     "Best Hair Transplant Lahore",
     "FUE Hair Transplant Lahore",
@@ -17,8 +17,8 @@ export const metadata: Metadata = {
     canonical: "https://www.hairskill.com/hair-transplant",
   },
   openGraph: {
-    title: "Best Hair Transplant in Lahore | FUE & DHI | Hair Skill",
-    description: "Looking for the best hair transplant in Lahore? We offer seamless FUE, DHI, and Unshaven techniques with natural hairlines and maximum graft survival.",
+    title: "Hair Transplant in Lahore: FUE, DHI & Unshaven | Hair Skill",
+    description: "Compare FUE, DHI and unshaven hair transplant in Lahore, with graft planning, recovery timelines and costs. Book a surgeon-led consultation.",
     url: "https://www.hairskill.com/hair-transplant",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

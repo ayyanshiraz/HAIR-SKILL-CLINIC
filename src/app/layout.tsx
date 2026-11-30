@@ -14,14 +14,16 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    default: "Hair Skill Clinic | Best Hair Transplant in Lahore",
-    template: "%s"
+    default: "Hair Skill Clinic Lahore | Hair Restoration & Transplant", // 56
+    template: "%s", // keep as is for now (see note 1)
   },
-  description: "Looking for the best hair transplant in Lahore? Hair Skill Clinic offers advanced FUE, DHI, and hair restoration surgery. Book your free consultation!",
+  description:
+    "Hair Skill Clinic, Gulberg III, Lahore: hair transplant, PRP and non-surgical hair systems led by Dr. Mansoor Ahmad. Book a consultation.", // 137
   metadataBase: new URL("https://www.hairskill.com"),
   openGraph: {
-    title: "Hair Skill Clinic | Best Hair Transplant & Restoration in Lahore",
-    description: "Welcome to Hair Skill, the premier medical clinic in Lahore for advanced hair transplants, FUE, DHI, and non-surgical hair systems.",
+    title: "Hair Skill Clinic Lahore | Hair Restoration & Transplant",
+    description:
+      "Hair restoration clinic in Gulberg III, Lahore, led by Dr. Mansoor Ahmad. Hair transplant, PRP and hair units. Book a consultation.", // 131
     siteName: "Hair Skill Clinic",
     locale: "en_PK",
     type: "website",
@@ -31,7 +33,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         alt: "Hair Skill Clinic Lahore",
-      }
+      },
     ],
   },
   twitter: {

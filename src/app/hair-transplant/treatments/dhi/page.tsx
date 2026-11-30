@@ -4,21 +4,14 @@ import dynamic from "next/dynamic";
 const DhiClient = dynamic(() => import("../../../../components/DhiClient"));
 
 export const metadata: Metadata = {
-  title: "DHI Hair Transplant in Lahore | Choi Pen | Hair Skill",
-  description: "Achieve a flawless hairline with an advanced DHI hair transplant in Lahore. We use Choi Implanter Pens for direct implantation and natural angle control.",
-  keywords: [
-    "DHI Hair Transplant Lahore",
-    "Direct Hair Implantation Lahore",
-    "Choi Implanter Pen Lahore",
-    "No Incision Hair Transplant",
-    "DHI Hairline Hair Skill"
-  ],
+  title: "DHI Hair Transplant in Lahore: Cost & Results | Hair Skill",
+  description: "DHI hair transplant in Lahore with Choi Implanter Pens: who qualifies, cost, recovery and results. Book a consultation with Dr. Mansoor Ahmad.",
   alternates: {
     canonical: "https://www.hairskill.com/hair-transplant/treatments/dhi",
   },
   openGraph: {
-    title: "DHI Hair Transplant in Lahore | Choi Pen | Hair Skill",
-    description: "Achieve a flawless hairline with an advanced DHI hair transplant in Lahore. We use Choi Implanter Pens for direct implantation and natural angle control.",
+    title: "DHI Hair Transplant in Lahore: Cost & Results | Hair Skill",
+    description: "DHI hair transplant in Lahore with Choi Implanter Pens: who qualifies, cost, recovery and results. Book a consultation with Dr. Mansoor Ahmad.",
     url: "https://www.hairskill.com/hair-transplant/treatments/dhi",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

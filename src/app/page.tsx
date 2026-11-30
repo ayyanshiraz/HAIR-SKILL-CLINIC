@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import HomePageClient from "../components/HomePageClient";
 
 export const metadata: Metadata = {
-  title: "Hair Skill Clinic | Best Hair Transplant & Restoration in Lahore",
-  description: "Experience the best hair transplant in Lahore at Hair Skill Clinic. We offer advanced FUE procedures, natural hairline restoration, and premium patient care.",
+  title: "Hair Skill Clinic Lahore | Hair Transplant in Gulberg III",
+  description: "Hair Skill Clinic in Gulberg III, Lahore: FUE and DHI hair transplants, PRP and hair units led by Dr. Mansoor Ahmad. Book a consultation today.",
   keywords: [
     "Best Hair Transplant Lahore",
     "Hair Transplant Clinic Lahore",
@@ -15,8 +15,8 @@ export const metadata: Metadata = {
     canonical: "https://www.hairskill.com",
   },
   openGraph: {
-    title: "Best Hair Transplant Clinic in Lahore | Hair Skill",
-    description: "Experience the best hair transplant in Lahore at Hair Skill Clinic. We offer advanced FUE procedures, natural hairline restoration, and premium patient care.",
+    title: "Hair Skill Clinic Lahore | Hair Transplant in Gulberg III",
+    description: "Hair Skill Clinic in Gulberg III, Lahore: FUE and DHI hair transplants, PRP and hair units led by Dr. Mansoor Ahmad. Book a consultation today.",
     url: "https://www.hairskill.com",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",
