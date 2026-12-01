@@ -173,12 +173,12 @@ export const hairTransplantBlogs: BlogPost[] = [
     id: 13,
     slug: "dhi-hair-transplant-lahore-procedure-benefits",
     category: "hair-transplant",
-    title: "DHI Hair Transplant in Lahore: Procedure Steps, Benefits, and 2026 Cost Guide",
+    title: "DHI Hair Transplant in Lahore: Procedure Steps, Benefits and Recovery",
     date: "September 01, 2026",
     previewImage: "/blogs/hairtransplant/4.webp",
     summary: "Discover Direct Hair Implantation (DHI) at Hair Skill Clinic in Lahore. Learn how the Choi implanter pen works, key density benefits, and how 2026 session costs are evaluated in Pakistan.",
     seoDescription: "Explore DHI hair transplant in Lahore at Hair Skill Clinic. Learn Choi implanter pen steps, graft survival benefits, and consultation-based session packages.",
-    metaTitle: "DHI Hair Transplant in Lahore: Procedure, Benefits & Cost",
+    metaTitle: "DHI Hair Transplant in Lahore: Steps, Benefits & Recovery ",
     focusKeyword: "DHI hair transplant in Lahore",
     content: (
       <>
