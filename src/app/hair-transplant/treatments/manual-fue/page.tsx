@@ -5,7 +5,7 @@ const ManuelFueClient = dynamic(() => import("../../../../components/ManualFueCl
 
 export const metadata: Metadata = {
   title: "Manual FUE Hair Transplant in Lahore | Hair Skill",
-  description: "Get a highly controlled Manual FUE hair transplant in Lahore. We use one-by-one manual punch extraction to ensure maximum graft survival and pristine quality.",
+  description: "Get a highly controlled Manual FUE hair transplant in Lahore. One-by-one manual punch extraction for maximum graft survival and pristine quality..",
   keywords: [
     "Manual FUE Transplant Lahore",
     "Manual Graft Extraction Lahore",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Manual FUE Hair Transplant in Lahore | Hair Skill",
-    description: "Get a highly controlled Manual FUE hair transplant in Lahore. We use one-by-one manual punch extraction to ensure maximum graft survival and pristine quality.",
+    description: "Get a highly controlled Manual FUE hair transplant in Lahore. One-by-one manual punch extraction for maximum graft survival and pristine quality..",
     url: "https://www.hairskill.com/hair-transplant/treatments/manual-fue",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

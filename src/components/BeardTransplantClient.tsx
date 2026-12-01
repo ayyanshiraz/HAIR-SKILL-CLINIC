@@ -48,11 +48,11 @@ export default function BeardTransplantClient() {
   const faqList = [
     {
       q: "How much is a beard transplant in Pakistan?",
-      a: "Most patients invest inside accessible local package brackets in PKR depending on target density technique choice Sapphire FUE or DHI and your underlying donor capacity. Hair Skill supplies exact package calculations upfront after your online audit."
+      a: "Beard transplant pricing is not fixed. It depends on target density, the technique chosen (Sapphire FUE or DHI) and your donor capacity. After your evaluation you see the plan and its cost before you commit."
     },
     {
       q: "What does beard transplant cost depend on?",
-      a: "Key factors include graft count method used the anatomical size of the facial area and your native donor strength. This explains why customized structural reconstructions move into corresponding package tiers."
+      a: "Key factors include graft count, the method used, the size of the facial area and your donor strength. This is why two patients can receive different plans and costs."
     },
     {
       q: "How many grafts will I need for beard transplantation?",
@@ -400,7 +400,7 @@ export default function BeardTransplantClient() {
 
                   <div className="space-y-6 mb-6">
                     <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                      <h3 className="text-xl font-black text-[#772424] mb-2">Typical Market Tiers in PKR</h3>
+                      <h3 className="text-xl font-black text-[#772424] mb-2">How beard transplant pricing is set</h3>
                       <p className="text-black font-medium text-base leading-relaxed">
                         Across accredited facilities in Lahore, partial beard or mustache restorations sit inside accessible introductory brackets in PKR, which often beats the average beard transplant cost in Karachi, while complete full-face transformations move into comprehensive upper-tier package ranges upfront. Fixed packages in Lahore offer massive relative savings over Western per-graft fee structures. Cheap unaccredited options usually cut corners on medical hygiene, paying the price later. Whether you need to know the beard hair transplant cost or general pricing, we keep it clear.
                       </p>

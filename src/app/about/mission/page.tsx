@@ -43,12 +43,12 @@ export default function MissionPage() {
   };
 
   return (
-    <main>
+    <div>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <MissionClient />
-    </main>
+    </div>
   );
 }

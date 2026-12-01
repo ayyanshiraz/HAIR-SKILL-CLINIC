@@ -65,7 +65,7 @@ export default async function SingleBlogPage({ params }: { params: Promise<{ slu
   
   // Doctor Author Schema
   const doctor = { 
-    "@type": "Physician", 
+    "@type": "Person", 
     "@id": `${baseUrl}/doctors/dr-mansoor-ahmad#physician`, 
     name: "Dr. Mansoor Ahmad", 
     url: `${baseUrl}/doctors/dr-mansoor-ahmad` 

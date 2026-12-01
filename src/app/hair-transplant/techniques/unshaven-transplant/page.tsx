@@ -5,20 +5,14 @@ const UnshavenTransplantClient = dynamic(() => import("../../../../components/Un
 
 export const metadata: Metadata = {
   title: "Unshaven Hair Transplant in Lahore | Hair Skill Clinic",
-  description: "Get a discreet unshaven hair transplant in Lahore. Restore density without shaving your head at Hair Skill.",
-  keywords: [
-    "Unshaven Hair Transplant Lahore",
-    "No Shave FUE Lahore",
-    "Discreet Hair Transplant Lahore",
-    "Unshaven FUE Hair Skill",
-    "Hair Transplant No Head Shave"
-  ],
+  description: "Get a discreet unshaven hair transplant in Lahore and restore density without shaving your head. Book a surgeon-led consultation at Hair Skill.",
+
   alternates: {
     canonical: "https://www.hairskill.com/hair-transplant/techniques/unshaven-transplant",
   },
   openGraph: {
     title: "Unshaven Hair Transplant in Lahore | Hair Skill Clinic",
-    description: "Get a discreet unshaven hair transplant in Lahore. Restore density without shaving your head at Hair Skill.",
+    description: "Get a discreet unshaven hair transplant in Lahore and restore density without shaving your head. Book a surgeon-led consultation at Hair Skill.",
     url: "https://www.hairskill.com/hair-transplant/techniques/unshaven-transplant",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",
@@ -49,12 +43,12 @@ export default function UnshavenTransplantPage() {
   };
 
   return (
-    <main>
+    <div>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <UnshavenTransplantClient />
-    </main>
+    </div>
   );
 }

@@ -77,12 +77,12 @@ export default function PreOpPage() {
   };
 
   return (
-    <main>
+    <div>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <PreOpClient />
-    </main>
+    </div>
   );
 }

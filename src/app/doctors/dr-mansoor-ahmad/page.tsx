@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 export default function DoctorsCategoryPage() {
   const doctorSchema = {
     "@context": "https://schema.org",
-    "@type": "Physician",
+    "@type": "Person",
     "@id": "https://www.hairskill.com/doctors/dr-mansoor-ahmad#physician",
     name: "Dr Mansoor Ahmad",
     jobTitle: "Senior Chief Surgeon and Medical Director",

@@ -13,7 +13,7 @@ export const generalBlogs: BlogPost[] = [
     previewImage: "/blogs/general/2.webp",
     summary: "Discover what determines hair transplant pricing in Lahore in 2026. Learn how baldness grade, graft requirements, and 1-day or 2-day FUE and DHI sessions shape your custom quote at Hair Skill Clinic.",
     seoDescription: "Wondering what determines hair transplant pricing in Lahore? Learn how scalp evaluation, graft count, and Manual or Motorized FUE with DHI sessions determine your cost.",
-    metaTitle: "Factors Affecting Hair Transplant Cost in Lahore (2026 Guide)",
+    metaTitle: "Hair Transplant Cost Factors in Lahore (2026 Guide)",
     focusKeyword: "factors affecting hair transplant cost in Lahore",
     content: (
       <>

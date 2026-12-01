@@ -76,7 +76,7 @@ export default function PrpClient() {
     },
     {
       q: "How does the pricing behave in Lahore Pakistan?",
-      a: "Pricing behaves inside accessible local package tiers in PKR structured around your specific concentration protocol. It provides immense relative savings over Western calculations."
+      a: "There is no fixed PRP price. After your scalp evaluation, your plan is set around the number of sessions you need and the PRP protocol used, and you see the plan and its cost before you commit."
     }
   ];
 
@@ -233,7 +233,8 @@ export default function PrpClient() {
                 <div className="space-y-6 mb-8">
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Doctor Led Treatment From Start to Finish</h3>
-                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">No rushed injections. No generic patterns. Every step is performed by a hair restoration specialist who evaluates your scalp density maps and shedding history before recommending PRP.</p>
+                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">No rushed injections. No generic patterns. Every step is performed by a hair restoration specialist who evaluates your scalp density maps and shedding history before recommending PRP.{" "}
+<Link href="/doctors/dr-mansoor-ahmad" className="font-semibold text-[#772424] hover:underline">Meet Dr. Mansoor Ahmad</Link>, who leads the clinic.</p>
                   </div>
 
                   <div>
@@ -453,6 +454,10 @@ export default function PrpClient() {
 
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">PRP After a Hair Transplant & Combination Plans</h3>
+                    <p className="text-gray-600 mb-4">
+  If you are planning PRP alongside a transplant, your plan and its cost are set together after evaluation. See how{" "}
+  <Link href="/hair-transplant/cost" className="font-semibold text-[#772424] hover:underline">hair transplant cost is determined</Link>.
+</p>
                     <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">Once healing passes the early phase prp after surgery supports surrounding tissue nourishing native hair near grafts easing tightness and balancing recovery. Some clinics claim PRP boosts survival; we take a realistic view. Success depends on surgical skill and implantation depth. PRP simply supports the environment.</p>
                     <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-4">Combination Plans: Paired with surgical packages microneedling localized minoxidil stem cells or advanced extracellular options. You follow a structured treatment ladder adapting to your condition.</p>
                     <p className="text-black text-base md:text-lg leading-relaxed font-bold bg-gray-50 p-6 rounded-2xl border-l-4 border-[#772424]">
@@ -479,6 +484,10 @@ export default function PrpClient() {
 
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Does PRP Really Work? Evidence & Expectations</h3>
+                    <p className="text-gray-600 mb-4">
+  See real patient results in our{" "}
+  <Link href="/before-after" className="font-semibold text-[#772424] hover:underline">before and after gallery</Link>.
+</p>
                     <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">Current research shows clear benefits for androgenetic alopecia reporting improved density reduced shedding and healthier cycles. However it is not equally effective for everyone. Some respond strongly some see mild change and a small percentage see little difference. Honest screening protects results.</p>
                     <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-4">Before and After photos show fuller outlines in early stage patients while advanced smooth bald areas do not respond.</p>
                     <p className="text-black text-base md:text-lg leading-relaxed font-bold bg-gray-50 p-6 rounded-2xl border-l-4 border-[#772424]">

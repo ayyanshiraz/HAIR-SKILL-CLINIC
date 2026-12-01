@@ -48,7 +48,7 @@ export default function DhiClient() {
     },
     {
       q: "How much does a DHI hair transplant cost in Pakistan?",
-      a: "Most clinics offer DHI inside accessible local package brackets in PKR upfront. Your DHI Hair Transplant in Lahore cost calculation depends on density needs method choice and complexity providing immense savings over Western tiers."
+      a: "There is no fixed DHI price. After a scalp evaluation your surgeon sets the plan, and the cost depends on the grafts you need, the areas treated and the method chosen. You see the plan and its cost before you commit."
     },
     {
       q: "How long does a DHI procedure take?",
@@ -287,13 +287,14 @@ export default function DhiClient() {
 
                 <div className="space-y-6 mb-6">
                   <div>
-                    <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Why Pakistan leads in DHI</h3>
-                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">High case volume matters in this field. Lahore treats thousands of FUE and DHI patients every year giving surgeons more hands on experience. This consistency is one reason DHI hair transplant Lahore searches often point to clinics here. Another reason is affordability inside accessible local PKR tiers. Hair restoration in Pakistan sits significantly lower than Western calculations which allows patients to access advanced methods without inflated pricing.</p>
+                    <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Why patients choose Lahore for DHI</h3>
+                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">Surgeon experience matters in this field. Regular hands-on practice with DHI builds consistency, which is one reason DHI hair transplant Lahore searches often point to clinics here. Another reason is affordability inside accessible local PKR tiers. Hair restoration in Pakistan sits significantly lower than Western calculations which allows patients to access advanced methods without inflated pricing.</p>
                   </div>
 
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Why Hair Skill stands out and Patient appreciation</h3>
-                    <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">At Hair Skill, the surgeon opens every design session personally and decides whether DHI suits your pattern. Some people need detail work; others need wide coverage. DHI is applied where it makes sense not where marketing suggests. That is how we maintain donor safety and long term planning.</p>
+                    <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">At Hair Skill, the surgeon opens every design session personally and decides whether DHI suits your pattern.{" "}
+<Link href="/doctors/dr-mansoor-ahmad" className="font-semibold text-[#772424] hover:underline">Meet Dr. Mansoor Ahmad</Link> Some people need detail work; others need wide coverage. DHI is applied where it makes sense not where marketing suggests. That is how we maintain donor safety and long term planning.</p>
                     <p className="text-black text-base md:text-lg font-bold mb-2">What most patients appreciate:</p>
                     <div className="space-y-1 ml-2 mb-4">
                       {[
@@ -452,6 +453,11 @@ export default function DhiClient() {
                 <div className="space-y-6 mb-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
                     <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">How DHI pricing is set at Hair Skill Clinic</h3>
+                    <p className="text-gray-600 mb-4">
+  Every plan is set after evaluation, so there is no fixed package price. Read how{" "}
+  <Link href="/hair-transplant/cost" className="font-semibold text-[#772424] hover:underline">hair transplant cost is determined</Link>{" "}
+  at Hair Skill Clinic.
+</p>
                     <p className="text-black font-medium text-base leading-relaxed">
                       Most reputable clinical facilities in Lahore offer DHI inside accessible local package brackets in PKR depending on your precise graft count and structural complexity. If an unaccredited center advertises suspiciously cheap options it usually indicates rushed technician extractions with zero angle mapping upfront.
                     </p>
@@ -546,6 +552,11 @@ export default function DhiClient() {
                 <div className="space-y-6 mb-6">
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">What natural results actually look like</h3>
+                    AFTER (insert):
+<p className="text-gray-600 mb-4">
+  See what natural DHI results look like in our{" "}
+  <Link href="/before-after" className="font-semibold text-[#772424] hover:underline">before and after gallery</Link>.
+</p>
                     <p className="text-black text-base md:text-lg font-medium leading-relaxed">Natural does not mean overly dense up front. It means the hairline grows in irregular microangles. Density increases gradually toward the midscalp. Single grafts sit at the front; doubles and triples sit behind them. With a DHI hairline compared to an FUE hairline the difference often shows in softness allowing finer transitions and a less uniform look.</p>
                   </div>
 

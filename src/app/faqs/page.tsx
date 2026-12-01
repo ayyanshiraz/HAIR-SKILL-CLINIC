@@ -5,14 +5,14 @@ const FAQClient = dynamic(() => import("../../components/FAQSClient"));
 
 export const metadata: Metadata = {
   title: "Hair Transplant FAQs & Aftercare Info | Hair Skill Lahore",
-  description: "Got questions about hair transplant procedures or PRP aftercare? Find comprehensive answers and recovery guidelines on the Hair Skill Clinic Lahore FAQ page.",
+  description: "Got questions about hair transplant procedures or PRP aftercare? Find answers and recovery guidelines on the Hair Skill Clinic Lahore FAQ page.",
   keywords: ["Hair Transplant FAQs Lahore", "PRP Treatment Questions", "Hair Surgery Aftercare FAQs", "Hair Clinic Queries Lahore", "Hair Skill FAQs"],
   alternates: {
     canonical: "https://www.hairskill.com/faqs",
   },
   openGraph: {
     title: "Hair Transplant FAQs & Aftercare Info - Hair Skill Lahore",
-    description: "Got questions about hair transplant procedures or PRP aftercare? Find comprehensive answers and recovery guidelines on the Hair Skill Clinic Lahore FAQ page.",
+    description: "Got questions about hair transplant procedures or PRP aftercare? Find answers and recovery guidelines on the Hair Skill Clinic Lahore FAQ page.",
     url: "https://www.hairskill.com/faqs",
     siteName: "Hair Skill Clinic",
     images: [

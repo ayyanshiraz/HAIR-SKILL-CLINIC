@@ -459,7 +459,7 @@ export default function SideburnClient() {
 
                 <div className="space-y-6 mb-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">Typical Package Tiers in PKR at Hair Skill Clinic</h3>
+                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">How sideburn transplant pricing is set at Hair Skill Clinic</h3>
                     <p className="text-black font-medium text-base leading-relaxed">
                       At Hair Skill investment tiers in PKR comfortably cover a wide variety of cases from minor density work to complete facial reconstruction. Smaller touch ups for thinning sideburns tend to sit inside accessible introductory brackets while rebuilding asymmetrical or patchy sideburns congenital absent sideburns or areas affected by scars burns trauma in sideburn area shifts toward comprehensive upper tier package ranges. Guests with post facelift sideburn loss or distortion often need detailed micro angle adjustments which also influence final tier planning. Procedures performed with FUE or DHI deliver high precision while FUT is avoided.
                     </p>
@@ -467,7 +467,7 @@ export default function SideburnClient() {
 
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
                     <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">What Hair Skill Packages Commonly Include</h3>
-                    <p className="text-black font-medium text-base leading-relaxed mb-3">Most sideburn hair transplant price packages in PKR at Hair Skill cover consultation doctor led planning extraction implantation medications and follow up care. </p>
+                    <p className="text-black font-medium text-base leading-relaxed mb-3">Sideburn transplant pricing is not fixed. It depends on the number of grafts and the technique. Your plan covers consultation, doctor-led planning, extraction, implantation, medications and follow-up care, and you see the plan and its cost before you commit. </p>
                     <p className="text-black font-bold text-base leading-relaxed border-t border-gray-200/80 pt-3">
                       Our financial counselors note cost makes sense only when compared with result quality. A balanced natural sideburn provides lifelong value far beyond initial investment.
                     </p>

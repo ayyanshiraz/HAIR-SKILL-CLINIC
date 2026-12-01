@@ -60,7 +60,7 @@ export default function SapphireClient() {
     },
     {
       q: "How much does a Sapphire FUE hair transplant cost in Pakistan?",
-      a: "Most international patients invest inside accessible local package brackets in PKR upfront depending on grafts technique combination hairline complexity and repair needs."
+      a: "Sapphire FUE pricing is not fixed. It depends on the number of grafts, the technique combination, hairline complexity and any repair needs. After your evaluation you see the plan and its cost before you commit."
     },
     {
       q: "Are all clinics offering Sapphire FUE the same?",
@@ -213,7 +213,7 @@ export default function SapphireClient() {
                 <div className="space-y-6 mb-8">
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Why Pakistan leads in Sapphire FUE</h3>
-                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">Patients travel from the USA UK Europe the Middle East and local cities like Islamabad and Multan because they can receive advanced treatments inside accessible package tiers for a fraction of Western tier calculations. Hair restoration in Pakistan sits significantly lower than heavy capital calculations in Western clinics. You receive medical planning cleanroom extraction and cellular aftercare without inflated pricing.</p>
+                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">Patients travel from the USA, UK, Europe, the Middle East and local cities like Islamabad and Multan for surgeon-led Sapphire FUE at Hair Skill. Hair restoration in Pakistan sits significantly lower than heavy capital calculations in Western clinics. You receive medical planning cleanroom extraction and cellular aftercare without inflated pricing.</p>
                   </div>
 
                   <div>
@@ -357,14 +357,14 @@ export default function SapphireClient() {
 
                 <div className="space-y-6 mb-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">Typical sapphire FUE package tiers in PKR</h3>
+                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">How Sapphire FUE pricing is set</h3>
                     <p className="text-black font-medium text-base leading-relaxed">
                       Most reputable clinics in Lahore operate inside competitive investment brackets in PKR. The final tier planning depends on graft count design complexity and surgeon involvement. Large cases or repair surgeries sit closer to comprehensive upper tier package ranges. Smaller sessions fall inside accessible introductory brackets.
                     </p>
                   </div>
 
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">What affects your quote & Global comparisons</h3>
+                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">What affects your Sapphire FUE quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed mb-3">Your custom quote depends on realistic factors such as total grafts needed technique choice Sapphire FUE DHI or mixed hairline complexity crown involvement donor density and thickness repair of previous poor work and surgeon time required. Patients searching for how much a sapphire restoration costs in Pakistan should know that honest clinics never promise high density with low graft counts. Density requires time and precise channel work.</p>
                     <p className="text-black font-bold text-base leading-relaxed border-t border-gray-200/80 pt-3">
                       Comparing investment ranges globally demonstrates an immense economic advantage: Rebuilding hair inside accessible local PKR package tiers offers 60 to 70 percent relative savings compared to heavy capital calculations in the USA or UK while supplying elite cleanroom surgical standards.

@@ -23,7 +23,7 @@ export default function Home() {
     "Mastering the Art of the Best Hair Transplant in Lahore with World-Class Expertise and Precision-Designed Hairlines.";
 
   return (
-    <main className="min-h-screen bg-[#772424] font-sans relative overflow-hidden">
+    <div className="min-h-screen bg-[#772424] font-sans relative overflow-hidden">
       <div
         className="absolute top-0 left-0 w-full h-[800px] pointer-events-none"
         style={{
@@ -188,6 +188,6 @@ export default function Home() {
       <PatientGuideStage />
       <TechniquesStage />
       <FAQStage />
-    </main>
+    </div>
   );
 }

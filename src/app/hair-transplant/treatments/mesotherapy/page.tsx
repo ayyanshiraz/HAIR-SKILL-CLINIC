@@ -5,7 +5,7 @@ const MesotherapyClient = dynamic(() => import("../../../../components/Mesothera
 
 export const metadata: Metadata = {
   title: "Hair Mesotherapy & Scalp Nutrition in Lahore | Hair Skill",
-  description: "Stop active hair shedding with advanced hair mesotherapy in Lahore. We use custom micro-injections of scalp vitamins to strengthen weak follicles naturally.",
+  description: "Stop active hair shedding with advanced hair mesotherapy in Lahore. Custom micro-injections of scalp vitamins strengthen weak follicles naturally.",
   keywords: [
     "Hair Mesotherapy Lahore",
     "Scalp Micro Injections Lahore",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Hair Mesotherapy & Scalp Nutrition in Lahore | Hair Skill",
-    description: "Stop active hair shedding with advanced hair mesotherapy in Lahore. We use custom micro-injections of scalp vitamins to strengthen weak follicles naturally.",
+    description: "Stop active hair shedding with advanced hair mesotherapy in Lahore. Custom micro-injections of scalp vitamins strengthen weak follicles naturally.",
     url: "https://www.hairskill.com/hair-transplant/treatments/mesotherapy",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

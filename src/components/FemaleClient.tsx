@@ -56,7 +56,7 @@ export default function FemaleClient() {
     },
     {
       q: "How much does a female hair transplant cost in Pakistan?",
-      a: "Most women invest inside accessible local package brackets in PKR, depending on technique choice FUE or DHI, graft count, and specific part line design needs. The final tier planning reflects your custom density layout upfront."
+      a: "Female hair transplant pricing is not fixed. It depends on the technique (FUE or DHI), the graft count and your part line and density design. After your evaluation you see the plan and its cost before you commit."
     },
     {
       q: "Is the procedure painful?",
@@ -445,7 +445,7 @@ export default function FemaleClient() {
 
                   <div className="space-y-6 mb-6">
                     <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                      <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">Typical Cost Brackets in PKR</h3>
+                      <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">How female hair transplant pricing is set</h3>
                       <p className="text-black font-medium text-base leading-relaxed">
                         Across trusted healthcare comparisons, the investment brackets in PKR comfortably cover most female fue hair transplant or DHI cases with specialized options for complex part line designs. Hair Skill Clinic typically offers accessible package brackets in local PKR tiers depending on graft count needed, the method chosen, and whether partial shave or unshaven methods are used. These local rates remain far below international premium calculations, making the female hair transplant cost highly competitive and structural restorations deeply value driven.
                       </p>

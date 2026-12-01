@@ -28,8 +28,8 @@ export const metadata: Metadata = {
 
 export default function CodeOfEthicsPage() {
   return (
-    <main>
+    <div>
       <CodeOfEthicsClient />
-    </main>
+    </div>
   );
 }

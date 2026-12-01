@@ -235,8 +235,8 @@ export default function AfroHairClient() {
 
                 <div className="space-y-6 mb-8">
                   <div>
-                    <h3 className="text-2xl font-black text-[#772424] mb-2">Cost advantage: Pakistan vs US and UK in PKR tiers</h3>
-                    <p className="text-black text-base md:text-lg leading-relaxed font-medium">Another reality matters. Afro hair transplant Pakistan cost is usually significantly lower than in Western countries. When you compare Afro hair transplant investment ranges in Pakistan vs USA UK or Europe the gap can be dramatic. Many medical guides highlight that a Pakistan Afro hair transplant is 60 to 70 percent more affordable in local PKR tiers than the US even when booking elite high quality clinics. You are not paying less for less care. You benefit from lower regional operating costs and a highly competitive local market.</p>
+                    <h3 className="text-2xl font-black text-[#772424] mb-2">What affects the cost of an Afro hair transplant</h3>
+                    <p className="text-black text-base md:text-lg leading-relaxed font-medium">Afro hair transplant cost is not fixed. It depends on the number of grafts, your curl pattern and donor capacity, and the method used. After your evaluation you see the plan and its cost before you commit.</p>
                   </div>
 
                   <div>
@@ -387,7 +387,7 @@ export default function AfroHairClient() {
 
                 <div className="space-y-6 mb-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-xl font-black text-[#772424] mb-2">Typical Afro hair transplant cost tiers in PKR</h3>
+                    <h3 className="text-xl font-black text-[#772424] mb-2">How Afro hair transplant pricing is set</h3>
                     <p className="text-black font-medium text-base leading-relaxed">
                       Rather than listing rigid volatile prices most Afro patients fall within highly accessible local PKR package tiers depending on technique choice and complexity. This aligns perfectly with standard restorative averages across accredited clinics in Lahore. Specialized repair cases widespread traction alopecia patterns or sessions requiring intense micro density sit inside corresponding adjusted PKR investment brackets.
                     </p>

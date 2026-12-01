@@ -28,6 +28,7 @@ export default function CostClient() {
             Hair Transplant Cost in Lahore.<br className="hidden md:block"/>
             <span className="text-[#772424]">Consultation-Based Pricing.</span>
           </h1>
+          
           <p className="mt-6 text-gray-600 text-base sm:text-lg max-w-2xl font-medium text-center md:text-left">
             At Hair Skill Clinic Lahore, every hair restoration procedure is customized to your anatomy. Because your required graft count, donor capacity, and baldness area are unique, your exact hair transplant cost is determined after a clinical scalp evaluation with our surgeon.
           </p>
@@ -50,7 +51,7 @@ export default function CostClient() {
             >
               <div className="mb-6">
                 <span className="text-xs font-black uppercase tracking-widest text-gray-500 bg-gray-200 px-3 py-1 rounded-full">Standard Surgical Option</span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a202c] mt-4">Motorized FUE <br/>with DHI</h2>
+                <Link href="/hair-transplant/treatments/motorized-fue" className="hover:underline">Motorized FUE with DHI</Link>
                 <p className="text-gray-600 text-sm mt-3 font-medium">Efficient follicular extraction combined with Direct Hair Implantation for dense frontal hairlines and broad coverage.</p>
               </div>
               
@@ -90,7 +91,7 @@ export default function CostClient() {
               
               <div className="mb-6">
                 <span className="text-xs font-black uppercase tracking-widest text-white/80 bg-black/20 px-3 py-1 rounded-full">Premium Precision Option</span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white mt-4">Manual FUE <br/>with DHI</h2>
+                <Link href="/hair-transplant/treatments/manual-fue" className="hover:underline">Manual FUE with DHI</Link>
                 <p className="text-white/80 text-sm mt-3 font-medium">Maximum donor preservation. The surgeon hand-extracts each follicle with tactile control to protect delicate roots.</p>
               </div>
               
@@ -209,14 +210,49 @@ export default function CostClient() {
           {/* Bottom Call to Action Block */}
           <div className="mt-12 text-center max-w-3xl mx-auto">
             <h3 className="text-xl font-extrabold text-gray-900 mb-4">Get Your Personalized Quote From Our Surgeon</h3>
+            <p className="text-gray-600 mb-4">
+  Your plan is prepared by{" "}
+  <Link href="/doctors/dr-mansoor-ahmad" className="font-semibold text-[#772424] hover:underline">
+    Dr. Mansoor Ahmad
+  </Link>{" "}
+  after your evaluation.
+</p>
             <p className="text-gray-600 font-medium leading-relaxed">
               Avoid misleading per-graft estimates or bargain packages that compromise on hygiene. Schedule an in-person scalp examination at Hair Skill Clinic in Gulberg III, Lahore, or send us your scalp photos on WhatsApp for a preliminary doctor assessment.
             </p>
+           
+<section className="max-w-3xl mx-auto mt-16 space-y-3 px-4">
+  <h3 className="text-2xl font-bold mb-4">Hair Transplant Cost: Common Questions</h3>
+
+  <details className="bg-gray-50 rounded-2xl p-5">
+    <summary className="font-semibold cursor-pointer">Why isn&apos;t there a fixed price?</summary>
+    <p className="mt-3 text-gray-600">
+      Every scalp is different. Your quote depends on the grafts you need, your donor quality and the method chosen, so it is set after evaluation. You see the plan and its cost before you commit.
+    </p>
+  </details>
+
+  <details className="bg-gray-50 rounded-2xl p-5">
+    <summary className="font-semibold cursor-pointer">What is included in my treatment plan?</summary>
+    <p className="mt-3 text-gray-600">
+      A consultation with Dr. Mansoor Ahmad including scalp analysis and graft calculation, the procedure with sterile single-use instruments, needle-free comfort anesthesia, and structured post-op guidance with follow-up checkups over 12 months.
+    </p>
+  </details>
+
+  <details className="bg-gray-50 rounded-2xl p-5">
+    <summary className="font-semibold cursor-pointer">Can I get an initial assessment without visiting?</summary>
+    <p className="mt-3 text-gray-600">
+      Yes. Send clear scalp photos on{" "}
+      <a href="https://wa.me/923014923336" className="font-semibold text-[#772424] hover:underline">WhatsApp</a>{" "}
+      for an initial assessment. Your final plan is confirmed at your evaluation.
+    </p>
+  </details>
+</section>
             <div className="mt-8">
               <Link href="https://wa.me/923014923336" target="_blank" className="inline-flex items-center gap-3 bg-[#772424] text-white font-extrabold px-8 py-4 rounded-xl hover:bg-[#8c2a2a] transition-all shadow-lg hover:scale-105 active:scale-95">
                 Book Your Scalp Evaluation Now <span>→</span>
               </Link>
             </div>
+            
           </div>
 
         </div>

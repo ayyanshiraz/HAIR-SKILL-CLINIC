@@ -366,7 +366,7 @@ export default function BodyClient() {
                   Most clinics follow similar patterns and public packages show highly accessible local PKR investment brackets structured around basic BHT cases with comprehensive upper tier PKR ranges allocated for multi donor or complex planning. For patients with advanced hair loss these tiers matter. Many need grafts from several different body zones. This increases surgical hours and planning time which affects total tier calculations.
                 </p>
 
-                <h3 className="text-2xl font-black text-[#772424] mb-3">Your exact tier calculation depends on:</h3>
+                <h3 className="text-2xl font-black text-[#772424] mb-3">Your exact quote depends on:</h3>
                 <div className="space-y-2 ml-2 mb-6">
                   {[
                     "total grafts needed",
@@ -385,7 +385,7 @@ export default function BodyClient() {
 
                 <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424] mb-6">
                   <h3 className="text-xl font-black text-[#772424] mb-2">How much does a body hair transplant cost in Pakistan?</h3>
-                  <p className="text-black font-medium text-base leading-relaxed mb-3">Most international patients invest within accessible local package brackets in PKR depending on graft count donor areas and complexity upfront. Pakistan remains far more affordable than the US or UK offering massive relative savings compared to heavy capital calculations abroad.</p>
+                  <p className="text-black font-medium text-base leading-relaxed mb-3">Body hair transplant pricing is not fixed. It depends on the graft count, the donor areas used and the complexity of the plan. After your evaluation you see the plan and its cost before you commit.</p>
                   <p className="text-black font-bold text-base leading-relaxed border-t border-gray-200/80 pt-3">
                     Our financial counselors add: BHT tier planning should match the precision required. More donor zones do not mean better outcomes unless the plan is thoughtfully built. You invest upfront in design not just grafts.
                   </p>
@@ -469,7 +469,7 @@ export default function BodyClient() {
                 <div className="space-y-6 mb-6">
                   <div>
                     <h3 className="text-2xl font-black text-[#772424] mb-2">Why Pakistan Stands Out</h3>
-                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">Accessible package tiers play a role but medical expertise matters more. Clinics in Pakistan often provide the same or better outcomes as Western countries within affordable local PKR brackets. Many international patients travel for procedures that would carry heavy premium calculations abroad. This includes comprehensive clinical packages that simplify the entire experience upfront.</p>
+                    <p className="text-black text-base md:text-lg font-medium leading-relaxed">Cost matters, but the surgeon's expertise and a plan suited to your donor area matter more. Ask any clinic who performs the procedure, how grafts are counted and what the quote includes.patients travel for procedures that would carry heavy premium calculations abroad. This includes comprehensive clinical packages that simplify the entire experience upfront.</p>
                   </div>
 
                   <div>

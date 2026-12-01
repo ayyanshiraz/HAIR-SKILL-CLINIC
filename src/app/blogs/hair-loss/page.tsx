@@ -4,14 +4,14 @@ import dynamic from "next/dynamic";
 const BlogsHairLossClient = dynamic(() => import("../../../components/BlogsHairLossClient"));
 
 export const metadata: Metadata = {
-  title: "Hair Fall Causes & Prevention Guides | Hair Skill Clinic Lahore",
+  title: "Hair Fall Causes & Prevention Guides | Hair Skill",
   description: "Why hair thins in Lahore, how to tell hair fall from male pattern baldness, and the best prevention treatments.",
   keywords: ["Hair Loss Treatment Lahore", "PRP Hair Therapy Lahore", "Ozone Scalp Treatment Lahore", "Stop Hair Fall", "Best Hair Clinic in Lahore"],
   alternates: {
     canonical: "https://www.hairskill.com/blogs/hair-loss",
   },
   openGraph: {
-    title: "Hair Loss Treatment & PRP Therapy Lahore - Hair Skill",
+    title: "Hair Fall Causes & Prevention Guides | Hair Skill",
     description: "Hair fall causes, prevention and treatment guides from Hair Skill Clinic Lahore: PRP, ozone therapy, medication and when to see a doctor.",
     url: "https://www.hairskill.com/blogs/hair-loss",
     siteName: "Hair Skill Clinic",

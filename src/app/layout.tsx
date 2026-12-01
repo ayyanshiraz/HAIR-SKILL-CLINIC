@@ -14,16 +14,16 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    default: "Hair Skill Clinic Lahore | Hair Restoration & Transplant", // 56
-    template: "%s", // keep as is for now (see note 1)
+    default: "Hair Skill Clinic Lahore | Hair Restoration & Transplant",
+    template: "%s",
   },
   description:
-    "Hair Skill Clinic, Gulberg III, Lahore: hair transplant, PRP and non-surgical hair systems led by Dr. Mansoor Ahmad. Book a consultation.", // 137
+    "Hair Skill Clinic, Gulberg III, Lahore: hair transplant, PRP and non-surgical hair systems led by Dr. Mansoor Ahmad. Book a consultation.",
   metadataBase: new URL("https://www.hairskill.com"),
   openGraph: {
     title: "Hair Skill Clinic Lahore | Hair Restoration & Transplant",
     description:
-      "Hair restoration clinic in Gulberg III, Lahore, led by Dr. Mansoor Ahmad. Hair transplant, PRP and hair units. Book a consultation.", // 131
+      "Hair restoration clinic in Gulberg III, Lahore, led by Dr. Mansoor Ahmad. Hair transplant, PRP and hair units. Book a consultation.",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",
     type: "website",
@@ -48,15 +48,16 @@ export default function RootLayout({
 }) {
   const globalSchema = {
     "@context": "https://schema.org",
-    "@type": ["MedicalClinic", "MedicalBusiness", "Organization"],
+    "@type": ["MedicalClinic"],
     "@id": "https://www.hairskill.com/#organization",
     name: "Hair Skill Clinic",
     alternateName: "Hair Skill",
-    description: "Hair Skill Clinic is a hair transplant clinic in Gulberg III, Lahore, offering FUE, DHI and Sapphire FUE hair restoration led by Dr. Mansoor Ahmad.",
+    description:
+      "Hair Skill Clinic is a hair transplant clinic in Gulberg III, Lahore, offering FUE, DHI and Sapphire FUE hair restoration led by Dr. Mansoor Ahmad.",
     url: "https://www.hairskill.com",
     logo: {
       "@type": "ImageObject",
-      url: "https://www.hairskill.com/home/logo.webp"
+      url: "https://www.hairskill.com/home/logo.webp",
     },
     image: "https://www.hairskill.com/home/owner1.webp",
     telephone: "+923014923336",
@@ -66,27 +67,28 @@ export default function RootLayout({
       telephone: "+923014923336",
       contactType: "customer service",
       areaServed: "PK",
-      availableLanguage: ["English", "Urdu"]
+      availableLanguage: ["English", "Urdu"],
     },
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Hotel MayFair 1st floor 50-52 E-III Commercial Zone Gulberg III",
+      streetAddress:
+        "Hotel MayFair 1st floor 50-52 E-III Commercial Zone Gulberg III",
       addressLocality: "Lahore",
       addressRegion: "Punjab",
       postalCode: "54660",
-      addressCountry: "PK"
+      addressCountry: "PK",
     },
     geo: {
       "@type": "GeoCoordinates",
       latitude: "31.5074",
-      longitude: "74.3490"
+      longitude: "74.3490",
     },
     hasMap: "https://maps.google.com/?q=Hair+Skill+Clinic+Lahore",
     sameAs: [
       "https://www.facebook.com/share/1H7FzSj5Uf/",
       "https://www.instagram.com/hairskillclinic",
       "https://youtube.com/@Hairskillclinic",
-      "https://www.tiktok.com/@hair_skill"
+      "https://www.tiktok.com/@hair_skill",
     ],
     openingHoursSpecification: [
       {
@@ -97,41 +99,46 @@ export default function RootLayout({
           "Wednesday",
           "Thursday",
           "Friday",
-          "Saturday"
+          "Saturday",
         ],
         opens: "11:00",
-        closes: "20:00"
-      }
+        closes: "20:00",
+      },
     ],
-    medicalSpecialty: "Dermatology",
+    medicalSpecialty: "https://schema.org/Dermatology",
     founder: {
-      "@type": "Physician",
+      "@type": "Person",
+      "@id": "https://www.hairskill.com/doctors/dr-mansoor-ahmad#person",
       name: "Dr. Mansoor Ahmad",
+      jobTitle: "Hair Transplant Surgeon",
+      url: "https://www.hairskill.com/doctors/dr-mansoor-ahmad",
       identifier: {
         "@type": "PropertyValue",
         name: "PMDC",
-        value: "1535-P"
+        value: "1535-P",
       },
-      medicalSpecialty: "Dermatology"
     },
     availableService: [
       {
         "@type": "MedicalProcedure",
         name: "FUE Hair Transplant",
-        procedureType: "https://schema.org/SurgicalProcedure"
+        procedureType: "https://schema.org/SurgicalProcedure",
       },
       {
         "@type": "MedicalProcedure",
         name: "DHI Hair Transplant",
-        procedureType: "https://schema.org/SurgicalProcedure"
-      }
-    ]
+        procedureType: "https://schema.org/SurgicalProcedure",
+      },
+    ],
   };
 
   return (
     <html lang="en-PK">
       <head>
-        <meta name="google-site-verification" content="dua9CfBmUhUJTblfDmVuVVupQ8cV1ccHtmVnW4BRWiQ" />
+        <meta
+          name="google-site-verification"
+          content="dua9CfBmUhUJTblfDmVuVVupQ8cV1ccHtmVnW4BRWiQ"
+        />
 
         <script
           type="application/ld+json"
@@ -156,7 +163,7 @@ export default function RootLayout({
         <div className="w-full flex-grow">
           <CartProvider>
             <MotionProvider>
-              {children}
+              <main id="main-content">{children}</main>
             </MotionProvider>
           </CartProvider>
         </div>

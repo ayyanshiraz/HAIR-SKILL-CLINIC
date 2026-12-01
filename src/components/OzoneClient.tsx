@@ -404,14 +404,14 @@ export default function OzoneClient() {
 
                 <div className="space-y-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-xl font-black text-[#772424] mb-2">Pakistan vs Global Investment Brackets</h3>
+                    <h3 className="text-xl font-black text-[#772424] mb-2">What affects your ozone therapy quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed">
                       Across Pakistan most clinics offer ozone hair treatment at package brackets that make long term care manageable. Typical ozone therapy cost ranges between 28000 to 42000 PKR per session depending on device quality and medical supervision. The same session in Western countries can be significantly higher. Many UK and US clinics charge several times the Pakistani average which makes multi session treatments expensive for patients dealing with hair thinning dandruff or irritation. Because ozone works best in a series cost differences matter. A full plan in Lahore can equal one or two sessions elsewhere.
                     </p>
                   </div>
 
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-xl font-black text-[#772424] mb-2">Hair Skill Clinic Package Tiers</h3>
+                    <h3 className="text-xl font-black text-[#772424] mb-2">Getting your ozone therapy plan and quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed mb-3">Hair Skill Clinic offers a straightforward package range. Sessions sit inside accessible local tiers ranging from 28000 to 42000 PKR based on the protocol device settings and your needs. You receive clear guidance on session count. Some patients need only a short series to manage dandruff or itchy scalp. Others with thinning or transplant recovery benefit from a structured plan. Your medical team tells you exactly what to expect.</p>
                     <p className="text-black font-medium text-base leading-relaxed border-t border-gray-200/80 pt-3 mb-3">Packages for Surgical Patients: Patients undergoing a hair transplant sometimes add ozone therapy after surgery or supportive scalp care sessions. Hair Skill creates customized lowest cost packages in Pakistan Rawalpindi and Karachi for those wanting combined PRP mesotherapy or follow up care. You get one coordinated plan instead of scattered treatments.</p>
                     <p className="text-black font-bold text-base leading-relaxed border-t border-gray-200/80 pt-3">

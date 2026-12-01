@@ -76,7 +76,7 @@ export default function MesotherapyClient() {
     },
     {
       q: "How does the pricing behave in Pakistan?",
-      a: "Pricing behaves in accessible local PKR brackets structured around your specific compound blend. It provides massive relative savings compared to heavy capital calculations in Western clinics."
+      a: "There is no fixed mesotherapy price. After your scalp evaluation, your plan is set around the compound blend and the number of sessions you need, and you see the plan and its cost before you commit."
     }
   ];
 
@@ -415,14 +415,14 @@ export default function MesotherapyClient() {
 
                 <div className="space-y-6 mb-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-xl font-black text-[#772424] mb-2">Pakistan vs UK and USA Investment Brackets</h3>
+                    <h3 className="text-xl font-black text-[#772424] mb-2">What affects your mesotherapy quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed">
                       Pakistan has become a leading destination for non-surgical hair treatments because package tiers remain exceptionally accessible while medical standards stay high. Many clinics in Lahore offer sessions inside an affordable hair mesotherapy price band, structured around your full course of treatment. In Western hubs like the UK or US, granular per-session calculations make completing an eight-session protocol heavily capital-intensive. International visitors frequently discover they can secure a competitive mesotherapy hair treatment price in Lahore for a fraction of Western tier calculations.
                     </p>
                   </div>
 
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-xl font-black text-[#772424] mb-2">Hair Skill Clinic Package Brackets in PKR</h3>
+                    <h3 className="text-xl font-black text-[#772424] mb-2">Getting your mesotherapy plan and quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed mb-3">Hair Skill keeps investment brackets completely straightforward. Your tier calculation behaves in accessible local PKR ranges, based on your compound formula and the overall mesotherapy session cost roadmap. Many patients choose a complete course of 4 to 8 sessions to stabilize shedding and bolster density upfront.</p>
                     <p className="text-black font-bold text-base leading-relaxed border-t border-gray-200/80 pt-3">
                       Our physicians share that thoughtful planning matters more than the number of sessions. A well-built plan saves money and improves outcomes.
