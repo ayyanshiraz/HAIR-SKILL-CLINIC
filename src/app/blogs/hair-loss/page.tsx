@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Hair Loss Treatment & PRP Therapy Lahore - Hair Skill",
-    description: "Struggling with hair loss? Discover clinically proven solutions like PRP and Ozone Scalp Therapy at Hair Skill Clinic Lahore to effectively stop hair fall.",
+    description: "Hair fall causes, prevention and treatment guides from Hair Skill Clinic Lahore: PRP, ozone therapy, medication and when to see a doctor.",
     url: "https://www.hairskill.com/blogs/hair-loss",
     siteName: "Hair Skill Clinic",
     images: [

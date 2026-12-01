@@ -52,7 +52,7 @@ export default function RootLayout({
     "@id": "https://www.hairskill.com/#organization",
     name: "Hair Skill Clinic",
     alternateName: "Hair Skill",
-    description: "As the premier hair transplant clinic in Lahore, we offer advanced FUE, DHI, and Sapphire hair restoration services.",
+    description: "Hair Skill Clinic is a hair transplant clinic in Gulberg III, Lahore, offering FUE, DHI and Sapphire FUE hair restoration led by Dr. Mansoor Ahmad.",
     url: "https://www.hairskill.com",
     logo: {
       "@type": "ImageObject",

@@ -196,7 +196,7 @@ export default function PrpClient() {
                   Comprehensive Medical Guide to PRP
                 </h2>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
-                  PRP hair treatment is a medical procedure that uses your own blood to support weaker follicles. At Hair Skill Clinic PRP hair treatment in Pakistan is planned like any other medical therapy not treated as a quick add on. The aim is simple: Help your hair stay longer in the growth phase and slow the thinning process.
+                  PRP hair treatment is a medical procedure that uses your own blood to support weaker follicles. At Hair Skill Clinic PRP Hair Treatment in Lahore is planned like any other medical therapy not treated as a quick add on. The aim is simple: Help your hair stay longer in the growth phase and slow the thinning process.
                 </p>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
                   During platelet rich plasma for hair sessions a small amount of blood is taken from your arm. It is then spun in a centrifuge to separate the plasma rich in platelets. This concentrated plasma is used for prp injections for hair loss directly into thinning areas. PRP uses growth factors from your blood that may signal follicles to work better supporting prp for hair restoration in the right candidates.
@@ -212,13 +212,13 @@ export default function PrpClient() {
                 </p>
 
                 <h2 className="text-2xl sm:text-3xl font-black text-[#772424] mt-4 tracking-tight">
-                  PRP Hair Treatment in Pakistan at Hair Skill Clinic
+                  PRP Hair Treatment in Lahore at Hair Skill Clinic
                 </h2>
                 <h3 className="text-lg sm:text-xl font-extrabold text-[#772424]">
                   A medically guided way to protect the hair you still have
                 </h3>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
-                  Thinning hair feels stressful. Shedding breaks your confidence. And waiting only makes the problem harder to control. PRP hair treatment in Pakistan at accessible prp hair treatment cost in pakistan tiers gives you a targeted science based method to support active follicles before they weaken further.
+                  Thinning hair feels stressful. Shedding breaks your confidence. And waiting only makes the problem harder to control. PRP Hair Treatment in Lahore at accessible prp hair treatment cost in pakistan tiers gives you a targeted science based method to support active follicles before they weaken further.
                 </p>
                 <p className="text-black text-base md:text-lg leading-relaxed font-extrabold">
                   At Hair Skill Clinic PRP is performed by doctors who understand the patterns behind prp for hair loss. Every session follows a structured plan built around your scalps biology not guesswork. This is hair care with a clear purpose. A plan you can trust.
@@ -498,14 +498,14 @@ export default function PrpClient() {
 
                 <div className="space-y-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">Pakistan vs Global Investment Brackets</h3>
+                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">What affects your PRP quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed">
                       Across accredited facilities in Lahore PRP hair treatment sits inside an exceptionally accessible local package bracket in PKR structured around your concentration protocol and session length. In Western hubs like the UK or US granular fee structures make completing a multi-session protocol heavily capital intensive. International visitors frequently discover they can execute an entire comprehensive three-session program in Lahore for a fraction of Western tier calculations.
                     </p>
                   </div>
 
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">Hair Skill Clinic Package Tiers & Value</h3>
+                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">Getting your plan and quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed mb-3">Hair Skill keeps investment brackets completely straightforward. Your custom tier calculation behaves in accessible local PKR ranges based on your concentration processing and whether PRP is bundled alongside surgical extractions or extracellular matrix infusions upfront.</p>
                     <p className="text-black font-bold text-base leading-relaxed border-t border-gray-200/80 pt-3">
                       Our physicians share: PRP is a time based treatment requiring consistency. Investment tiers should match medical quality; cheap options with poor technique become heavily expensive in the long run.
@@ -572,7 +572,7 @@ export default function PrpClient() {
                   Start Your PRP Hair Treatment Journey With Hair Skill Clinic
                 </h2>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium mb-6">
-                  If you are noticing thinning shedding or slow density changes you deserve clarity instead of guesswork. PRP hair treatment in Pakistan offers a medically guided way to support the follicles you still have without committing to surgery before you are ready. At Hair Skill Clinic the process is personal steady and transparent. You receive a plan shaped around your biology your goals and your stage of hair loss.
+                  If you are noticing thinning shedding or slow density changes you deserve clarity instead of guesswork. PRP Hair Treatment in Lahore offers a medically guided way to support the follicles you still have without committing to surgery before you are ready. At Hair Skill Clinic the process is personal steady and transparent. You receive a plan shaped around your biology your goals and your stage of hair loss.
                 </p>
                 <p className="text-black text-base md:text-lg font-medium mb-6">Your doctor examines your scalp reviews your history and explains whether PRP belongs in your treatment path. If it does you will know how many sessions you need when to expect improvement and what to combine it with for the best outcome. If not you will be guided toward other options matching your condition more realistically. This honesty protects your time budget and results. You do not have to navigate thinning alone. You do not have to guess what your hair needs. Hair Skill brings expert guidance into a simple supportive process respecting every stage of your journey.</p>
                 <p className="text-black text-base md:text-lg leading-relaxed font-extrabold">

@@ -2,13 +2,13 @@ import CostClient from "../../../components/CostClient";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Hair Transplant Cost in Lahore (2026) | Transparent FUE & DHI Prices",
+  title: "Hair Transplant Cost in Lahore (2026) | Hair Skill",
   description: "Understand hair transplant cost in Lahore: FUE and DHI price factors, graft counts and what is included. Get a personal quote after a scalp check.",
   alternates: {
     canonical: "https://www.hairskill.com/hair-transplant/cost",
   },
   openGraph: {
-    title: "Hair Transplant Cost in Lahore (2026) | Transparent FUE & DHI Prices",
+    title: "Hair Transplant Cost in Lahore (2026) | Hair Skill",
     description: "Understand hair transplant cost in Lahore: FUE and DHI price factors, graft counts and what is included. Get a personal quote after a scalp check.",
     url: "https://www.hairskill.com/hair-transplant/cost",
     siteName: "Hair Skill Clinic",

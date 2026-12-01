@@ -293,7 +293,7 @@ export default function DhiClient() {
 
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Why Hair Skill stands out and Patient appreciation</h3>
-                    <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">Hair Skill is shortlisted as a top DHI hair transplant clinic in Pakistan because surgeons open every design session themselves and decide whether DHI suits your pattern. Some people need detail work; others need wide coverage. DHI is applied where it makes sense not where marketing suggests. That is how we maintain donor safety and long term planning.</p>
+                    <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">At Hair Skill, the surgeon opens every design session personally and decides whether DHI suits your pattern. Some people need detail work; others need wide coverage. DHI is applied where it makes sense not where marketing suggests. That is how we maintain donor safety and long term planning.</p>
                     <p className="text-black text-base md:text-lg font-bold mb-2">What most patients appreciate:</p>
                     <div className="space-y-1 ml-2 mb-4">
                       {[
@@ -451,14 +451,14 @@ export default function DhiClient() {
 
                 <div className="space-y-6 mb-6">
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">Typical DHI package tiers in PKR</h3>
+                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">How DHI pricing is set at Hair Skill Clinic</h3>
                     <p className="text-black font-medium text-base leading-relaxed">
                       Most reputable clinical facilities in Lahore offer DHI inside accessible local package brackets in PKR depending on your precise graft count and structural complexity. If an unaccredited center advertises suspiciously cheap options it usually indicates rushed technician extractions with zero angle mapping upfront.
                     </p>
                   </div>
 
                   <div className="p-6 rounded-2xl bg-gray-50 border-l-4 border-[#772424]">
-                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">What affects your tier quote and Global comparisons</h3>
+                    <h3 className="text-lg sm:text-xl font-black text-[#772424] mb-2">What affects your DHI quote</h3>
                     <p className="text-black font-medium text-base leading-relaxed mb-3">Your custom tier quote depends on total grafts needed whether the case includes the hairline crown or both unshaven vs shaven approaches scattered thinning combined techniques donor density hair caliber surgeon time required and supportive additions like PRP.</p>
                     <p className="text-black font-bold text-base leading-relaxed border-t border-gray-200/80 pt-3">
                       Comparing investment ranges globally demonstrates an astonishing reality. DHI procedures in Pakistan sit inside local PKR package tiers offering incredible relative savings compared to upper tier calculations in the USA or UK while supplying elite cleanroom surgical standards.

@@ -4,21 +4,14 @@ import dynamic from "next/dynamic";
 const NeedleFreeClient = dynamic(() => import("../../../../components/NeedleFreeClient"));
 
 export const metadata: Metadata = {
-  title: "Painless Needle-Free Hair Transplant Lahore | Hair Skill",
-  description: "Get a painless needle-free hair transplant in Lahore. We use advanced jet injection anesthesia for maximum comfort at Hair Skill.",
-  keywords: [
-    "Painless Hair Transplant Lahore",
-    "Needle Free Anesthesia Lahore",
-    "Jet Injection Hair Transplant",
-    "Hair Transplant Without Pain",
-    "Hair Skill Clinic Lahore"
-  ],
+  title: "Needle-Free Hair Transplant in Lahore | Hair Skill | Hair Skill",
+  description: "Get a needle-free hair transplant in Lahore with jet injection anesthesia for a more comfortable procedure at Hair Skill.",
   alternates: {
     canonical: "https://www.hairskill.com/hair-transplant/techniques/needle-free",
   },
   openGraph: {
-    title: "Painless Needle-Free Hair Transplant Lahore | Hair Skill",
-    description: "Get a painless needle-free hair transplant in Lahore. We use advanced jet injection anesthesia for maximum comfort at Hair Skill.",
+    title: "Needle-Free Hair Transplant in Lahore | Hair Skill | Hair Skill",
+    description: "Get a needle-free hair transplant in Lahore with jet injection anesthesia for a more comfortable procedure at Hair Skill.",
     url: "https://www.hairskill.com/hair-transplant/techniques/needle-free",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",

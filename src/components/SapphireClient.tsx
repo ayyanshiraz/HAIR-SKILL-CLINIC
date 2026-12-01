@@ -218,7 +218,7 @@ export default function SapphireClient() {
 
                   <div>
                     <h3 className="text-xl sm:text-2xl font-black text-[#772424] mb-2">Why Hair Skill stands out & What patients look for</h3>
-                    <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">Hair Skill is shortlisted as a top sapphire hair transplant clinic in Pakistan because we limit the number of surgeries per day. This gives surgeons time to open every sapphire channel themselves. No rushed cases. No technician driven shortcuts. Patients get a design shaped by real doctors who understand density angles and long term donor health.</p>
+                    <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-3">At Hair Skill we limit surgeries per day so the surgeon can open every Sapphire channel personally.. This gives surgeons time to open every sapphire channel themselves. No rushed cases. No technician driven shortcuts. Patients get a design shaped by real doctors who understand density angles and long term donor health.</p>
                     <p className="text-black text-base md:text-lg font-medium leading-relaxed mb-4">Most people come to Hair Skill wanting clarity not flashy promises. They want to know if sapphire blades truly help their case. They want comfort natural flow and predictable density. That is exactly where surgeon led Sapphire FUE becomes valuable.</p>
                     <p className="text-black text-base md:text-lg leading-relaxed font-bold bg-gray-50 p-6 rounded-2xl border-l-4 border-[#772424]">
                       Our supervising physicians share: Tools matter but judgment matters more. We choose sapphire when it fits the patient never because it is trending.

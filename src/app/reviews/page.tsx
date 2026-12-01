@@ -5,7 +5,7 @@ const ReviewsClient = dynamic(() => import("../../components/ReviewsClient"));
 
 export const metadata: Metadata = {
   title: "Best Hair Transplant Reviews in Lahore | Hair Skill",
-  description: "Read real 5-star hair transplant reviews and patient success stories in Lahore. Discover why thousands trust Hair Skill Clinic for their FUE procedures.",
+  description: "Read real 5-star hair transplant reviews and patient success stories in Lahore. Read real hair transplant reviews and patient stories from Hair Skill Clinic Lahore. See results for FUE, DHI and more, then book a consultation.",
   keywords: [
     "Hair Transplant Reviews Lahore",
     "Best FUE Results Lahore",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Best Hair Transplant Reviews in Lahore | Hair Skill",
-    description: "Read real 5-star hair transplant reviews and patient success stories in Lahore. Discover why thousands trust Hair Skill Clinic for their FUE procedures.",
+    description: "Read real 5-star hair transplant reviews and patient success stories in Lahore. Read real hair transplant reviews and patient stories from Hair Skill Clinic Lahore. See results for FUE, DHI and more, then book a consultation.",
     url: "https://www.hairskill.com/reviews",
     siteName: "Hair Skill Clinic",
     locale: "en_PK",
