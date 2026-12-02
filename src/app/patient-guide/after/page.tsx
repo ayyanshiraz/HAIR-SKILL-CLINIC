@@ -44,8 +44,8 @@ export default function AfterProcedurePage() {
     "description": "Read our comprehensive hair transplant aftercare guide in Lahore. Learn what to expect during recovery, post-op washing tips, and graft care instructions.",
     "url": "https://www.hairskill.com/patient-guide/after",
     "image": "https://www.hairskill.com/patient-guide/7.webp",
-    "datePublished": "2026-01-15",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-01-15T00:00:00+05:00",
+    "dateModified": "2026-11-19T00:00:00+05:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.hairskill.com/patient-guide/after"

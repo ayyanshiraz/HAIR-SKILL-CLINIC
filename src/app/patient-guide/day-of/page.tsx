@@ -44,8 +44,8 @@ export default function DayOfProcedurePage() {
     "description": "Discover your complete surgery day itinerary for hair transplants in Lahore. Learn about our private shuttles, lunch options, and operation day timeline.",
     "url": "https://www.hairskill.com/patient-guide/day-of",
     "image": "https://www.hairskill.com/patient-guide/6.webp",
-    "datePublished": "2026-01-15",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-01-15T00:00:00+05:00",
+    "dateModified": "2026-11-19T00:00:00+05:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.hairskill.com/patient-guide/day-of"

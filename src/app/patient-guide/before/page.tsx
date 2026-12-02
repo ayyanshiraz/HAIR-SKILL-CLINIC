@@ -44,8 +44,8 @@ export default function BeforeProcedurePage() {
     "description": "Prepare for your hair transplant in Lahore with our strict pre-op guide. Learn essential medication rules, breakfast tips, and what to wear on surgery day.",
     "url": "https://www.hairskill.com/patient-guide/before",
     "image": "https://www.hairskill.com/home/techniques/4.webp",
-    "datePublished": "2026-01-15",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-01-15T00:00:00+05:00",
+    "dateModified": "2026-11-19T00:00:00+05:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.hairskill.com/patient-guide/before"

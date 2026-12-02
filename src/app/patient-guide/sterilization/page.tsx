@@ -44,8 +44,8 @@ export default function SterilizationPage() {
     "description": "Explore our strict sterilization and hygiene protocols in Lahore. We ensure complete infection control through advanced autoclaves.",
     "url": "https://www.hairskill.com/patient-guide/sterilization",
     "image": "https://www.hairskill.com/patient-guide/1.webp",
-    "datePublished": "2026-01-15",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-01-15T00:00:00+05:00",
+    "dateModified": "2026-11-19T00:00:00+05:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.hairskill.com/patient-guide/sterilization"

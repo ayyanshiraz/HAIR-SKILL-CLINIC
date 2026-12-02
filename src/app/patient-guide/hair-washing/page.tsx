@@ -44,8 +44,8 @@ export default function HairWashingPage() {
     "description": "Master your post-op scalp wash in Lahore. Learn how to safely apply panthenol foam, rinse grafts, and remove scabs at Hair Skill.",
     "url": "https://www.hairskill.com/patient-guide/hair-washing",
     "image": "https://www.hairskill.com/patient-guide/5.webp",
-    "datePublished": "2026-01-15",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-01-15T00:00:00+05:00",
+    "dateModified": "2026-11-19T00:00:00+05:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.hairskill.com/patient-guide/hair-washing"

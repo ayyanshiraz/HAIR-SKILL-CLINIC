@@ -44,8 +44,8 @@ export default function PatientGuidePage() {
     "description": "Explore our complete hair transplant patient guide in Lahore. Discover essential pre-op instructions, surgery day steps, and post-op care at Hair Skill.",
     "url": "https://www.hairskill.com/patient-guide",
     "image": "https://www.hairskill.com/home/owner1.webp",
-    "datePublished": "2026-01-15",
-    "dateModified": "2026-11-19",
+    "datePublished": "2026-01-15T00:00:00+05:00",
+    "dateModified": "2026-11-19T00:00:00+05:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.hairskill.com/patient-guide"
