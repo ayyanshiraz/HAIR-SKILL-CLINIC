@@ -34,11 +34,7 @@ export default function NeedleFreePage() {
     "name": "Painless Needle-Free Hair Transplant Lahore | Hair Skill",
     "description": "Get a painless needle-free hair transplant in Lahore. We use advanced jet injection anesthesia for maximum comfort at Hair Skill.",
     "url": "https://www.hairskill.com/hair-transplant/techniques/needle-free",
-    "publisher": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "publisher": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

@@ -35,11 +35,7 @@ export default function TruePhilosophyPage() {
     "name": "TRUE Philosophy & Hairline Design",
     "description": "Explore the TRUE Philosophy at Hair Skill Clinic Lahore: True Planning, True Hairline Design, Execution, and Innovation for natural results.",
     "url": "https://www.hairskill.com/about/our-approach",
-    "mainEntity": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "mainEntity": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

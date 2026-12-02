@@ -35,11 +35,7 @@ export default function MissionPage() {
     "name": "Clinic Mission & Vision",
     "description": "Discover the mission and vision of Hair Skill Clinic in Lahore. Our goal is to improve patient confidence through innovative hair restoration solutions.",
     "url": "https://www.hairskill.com/about/mission",
-    "mainEntity": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "mainEntity": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

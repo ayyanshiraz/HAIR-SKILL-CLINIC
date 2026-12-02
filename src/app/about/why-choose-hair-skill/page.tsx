@@ -35,11 +35,7 @@ export default function WhyChooseUsPage() {
     "name": "Why Choose Hair Skill Clinic?",
     "description": "Discover why patients choose Hair Skill Clinic Lahore. We combine medical precision with a patient-centered approach for trusted results.",
     "url": "https://www.hairskill.com/about/why-choose-hair-skill",
-    "mainEntity": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "mainEntity": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

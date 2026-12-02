@@ -54,12 +54,7 @@ export default function FutPage() {
       "alternateName": "Strip Method Hair Transplant",
       "bodyLocation": "Scalp"
     },
-    "provider": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "@id": "https://www.hairskill.com/#organization",
-      "url": "https://www.hairskill.com"
-    }
+    "provider": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

@@ -56,24 +56,12 @@ export default function AfterProcedurePage() {
       "jobTitle": "Lead Hair Transplant Surgeon",
       "url": "https://www.hairskill.com"
     },
-    "publisher": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.hairskill.com/home/owner1.webp"
-      }
-    },
+    "publisher": { "@id": "https://www.hairskill.com/#organization" },
     "about": {
       "@type": "MedicalSpecialty",
       "name": "Postoperative Care"
     },
-    "provider": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "provider": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

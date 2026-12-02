@@ -35,11 +35,7 @@ export default function DataProtectionPage() {
     "name": "Data Protection Policy",
     "description": "Review our Data Protection Policy. We are strictly committed to securing your personal and medical information under the laws of Pakistan.",
     "url": "https://www.hairskill.com/about/data-protection",
-    "publisher": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "publisher": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

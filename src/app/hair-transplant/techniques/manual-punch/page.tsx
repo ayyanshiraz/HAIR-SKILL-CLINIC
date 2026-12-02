@@ -41,11 +41,7 @@ export default function ManualPunchPage() {
     "name": "Manual Punch FUE Hair Transplant Lahore | Hair Skill",
     "description": "Get highly precise manual punch FUE in Lahore. We ensure maximum graft survival and controlled extraction with zero motor damage.",
     "url": "https://www.hairskill.com/hair-transplant/techniques/manual-punch",
-    "publisher": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "publisher": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

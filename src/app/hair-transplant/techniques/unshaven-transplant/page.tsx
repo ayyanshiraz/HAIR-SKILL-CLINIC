@@ -35,11 +35,7 @@ export default function UnshavenTransplantPage() {
     "name": "Unshaven Hair Transplant in Lahore | Hair Skill Clinic",
     "description": "Get a discreet unshaven hair transplant in Lahore. Restore density without shaving your head at Hair Skill.",
     "url": "https://www.hairskill.com/hair-transplant/techniques/unshaven-transplant",
-    "publisher": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "publisher": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

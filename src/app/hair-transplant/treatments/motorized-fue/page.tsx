@@ -39,11 +39,7 @@ export default function FueMotorizedPage() {
     "name": "Motorized FUE Hair Transplant in Lahore",
     "description": "Get a high-density Motorized FUE hair transplant in Lahore. We perform safe, high-speed graft extraction for mega-sessions and maximum natural regrowth.",
     "url": "https://www.hairskill.com/hair-transplant/treatments/motorized-fue",
-    "provider": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "address": "Lahore, Pakistan"
-    }
+    "provider": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

@@ -34,11 +34,7 @@ export default function DhiPage() {
     "name": "DHI Hair Transplant in Lahore",
     "description": "Achieve a flawless hairline with an advanced DHI hair transplant in Lahore. We use Choi Implanter Pens for direct implantation and natural angle control.",
     "url": "https://www.hairskill.com/hair-transplant/treatments/dhi",
-    "provider": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "address": "Lahore, Pakistan"
-    }
+    "provider": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

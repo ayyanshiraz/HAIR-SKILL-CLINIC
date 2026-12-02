@@ -41,11 +41,7 @@ export default function BodyPage() {
     "name": "Body Hair Transplant in Lahore | BHT | Hair Skill",
     "description": "Depleted scalp donor? Get the best Body Hair Transplant (BHT) in Lahore. We extract beard and chest follicles for maximum density at Hair Skill Clinic.",
     "url": "https://www.hairskill.com/hair-transplant/techniques/body",
-    "publisher": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "publisher": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

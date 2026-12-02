@@ -39,11 +39,7 @@ export default function ChineseMethodPage() {
     "name": "Chinese Hair Transplant Method in Lahore",
     "description": "Discover the high-density Chinese hair transplant method in Lahore combined with strategic PRP therapy.",
     "url": "https://www.hairskill.com/hair-transplant/treatments/chinese-hair-transplant",
-    "provider": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "address": "Lahore, Pakistan"
-    }
+    "provider": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

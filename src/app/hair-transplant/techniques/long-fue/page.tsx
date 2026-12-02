@@ -41,11 +41,7 @@ export default function LongFuePage() {
     "name": "Unshaven Long FUE Hair Transplant Lahore | Hair Skill",
     "description": "Get a discreet Long FUE hair transplant at Hair Skill Clinic Lahore. Restore density without shaving your head and keep your style.",
     "url": "https://www.hairskill.com/hair-transplant/techniques/long-fue",
-    "publisher": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "publisher": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

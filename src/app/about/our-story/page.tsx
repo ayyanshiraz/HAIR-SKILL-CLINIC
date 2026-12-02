@@ -32,18 +32,7 @@ export default function OurStoryPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "mainEntity": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com",
-      "image": "https://www.hairskill.com/about/story-hero.jpg",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Lahore",
-        "addressRegion": "Punjab",
-        "addressCountry": "PK"
-      }
-    }
+    "mainEntity": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

@@ -34,11 +34,7 @@ export default function GentleCarePage() {
     "name": "Gentle Care Program & Patient Comfort",
     "description": "Experience premium patient comfort at Hair Skill Lahore. Enjoy seamless hospitality, case managers, and 18 months of post-op observation.",
     "url": "https://www.hairskill.com/about/patient-care-standards",
-    "mainEntity": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "url": "https://www.hairskill.com"
-    }
+    "mainEntity": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

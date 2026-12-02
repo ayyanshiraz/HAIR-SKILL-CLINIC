@@ -42,11 +42,7 @@ export default function HairTransplantPage() {
     "name": "Hair Transplant Services",
     "description": "Comprehensive hair transplant treatments and advanced techniques at Hair Skill Clinic.",
     "url": "https://www.hairskill.com/hair-transplant",
-    "provider": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "address": "Lahore, Pakistan"
-    }
+    "provider": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (

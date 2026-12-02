@@ -10,11 +10,7 @@ const jsonLd = {
   "name": "Sapphire FUE Hair Transplant",
   "description": "Advanced Sapphire FUE hair transplant procedure in Lahore offering high density and faster recovery.",
   "relevantSpecialty": "Dermatology",
-  "provider": {
-    "@type": "MedicalClinic",
-    "name": "Hair Skill Clinic",
-    "url": "https://www.hairskill.com"
-  }
+  "provider": { "@id": "https://www.hairskill.com/#organization" }
 };
 
 export const metadata: Metadata = {

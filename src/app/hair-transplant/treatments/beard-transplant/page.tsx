@@ -56,12 +56,7 @@ export default function BeardTransplantPage() {
       "alternateName": "Facial Hair Restoration",
       "bodyLocation": "Face and Jawline"
     },
-    "provider": {
-      "@type": "MedicalClinic",
-      "name": "Hair Skill Clinic",
-      "@id": "https://www.hairskill.com/#organization",
-      "url": "https://www.hairskill.com"
-    }
+    "provider": { "@id": "https://www.hairskill.com/#organization" }
   };
 
   return (
