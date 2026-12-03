@@ -1671,7 +1671,7 @@ export const hairTransplantBlogs: BlogPost[] = [
     focusKeyword: "eyebrow transplant in Lahore",
     content: (
       <>
-        <h1 className="text-2xl md:text-3xl font-bold mb-4">Eyebrow Transplant in Lahore: Candidacy, Procedure, Healing and Natural Results</h1>
+        <h2 className="text-2xl md:text-3xl font-bold mb-4">Eyebrow Transplant in Lahore: Candidacy, Procedure, Healing and Natural Results</h2>
         <p className="mb-4 mt-2">An eyebrow transplant in Lahore is a minor surgical procedure that relocates healthy hair follicles from your scalp into sparse, patchy, or scarred areas of your brow. Unlike pencils or semi-permanent ink, these follicles continue growing real hair for life. Still, permanent hair alone does not guarantee realism. Natural outcomes rely heavily on artistic planning, careful graft selection, and strict control over brow angle and direction. Many men and women spend years dealing with gaps caused by childhood injuries, repeated over-plucking, or genetics. They search for a lasting thin-eyebrow treatment, yet hesitate out of one common fear: ending up with thick, blocky, or unnatural arches that grow straight upward. Understanding how surgeons plan, extract, and place each follicle takes the guesswork out of the decision.</p>
 
         <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">What Is an Eyebrow Transplant?</h2>
