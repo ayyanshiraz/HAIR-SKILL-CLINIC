@@ -365,7 +365,7 @@ export const hairLossBlogs: BlogPost[] = [
     focusKeyword: "minoxidil and finasteride in Pakistan",
     content: (
       <>
-        <h1 className="text-2xl md:text-3xl font-bold mb-4">Minoxidil and Finasteride in Pakistan: What Works, Side Effects, and When Medication Is Not Enough</h1>
+        <h2 className="text-2xl md:text-3xl font-bold mb-4">Minoxidil and Finasteride in Pakistan: What Works, Side Effects, and When Medication Is Not Enough</h2>
         <p className="mb-4 mt-2">In Pakistan, thousands of people purchase hair loss medicine in Pakistan from local pharmacies or social media pages without ever having their scalp examined. Patients inquiring about minoxidil and finasteride in Pakistan typically seek clear answers before beginning any treatment ensuring their money is not wasted and receiving proper guidance on the daily, long-term use of these medications. While both drugs can help reduce hair loss and restore thickness to thinning hair, they cannot regrow hair in areas where the hair follicles have completely vanished and the scalp has become entirely smooth. These treatments are most effective when hair loss is in its early stages and the regimen begins following an accurate medical diagnosis. Purchasing medication based on guesswork rather than professional advice can lead to wasted money, delays in receiving the correct treatment, and unnecessary anxiety regarding potential side effects that may not be fully understood.</p>
 
         <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">Who These Medications Are For and Who They Are Not For</h2>
@@ -487,7 +487,7 @@ export const hairLossBlogs: BlogPost[] = [
     focusKeyword: "female hair loss causes",
     content: (
       <>
-        <h1 className="text-2xl md:text-3xl font-bold mb-4">Hair Loss in Women in Lahore: PCOS, Thyroid, Postpartum and Iron Deficiency Explained</h1>
+        <h2 className="text-2xl md:text-3xl font-bold mb-4">Hair Loss in Women in Lahore: PCOS, Thyroid, Postpartum and Iron Deficiency Explained</h2>
         <p className="mb-4 mt-2">The majority of unexplained hair loss in women is caused by a recognisable internal trigger or scalp pattern that requires a thorough medical assessment before beginning any treatment. When hormones, iron storage, or follicular sensitivity are causing the change, switching oils, serums, or shampoos every few weeks rarely resolves the underlying issue. Understanding what is going on beneath the surface is the best first step for women living in Lahore, where summer heat, hard water, hectic home routines, and late shifts all play a part.</p>
         <p className="mb-4">After receiving conflicting advice from family members, salons, or social media clips, many women enter clinics feeling discouraged. Some blame Gulberg or Model Town hard water, others advocate costly herbal tonics, and a buddy suggests beginning a supplement immediately. Knowing the female hair loss causes makes it easier to distinguish between medical disorders that require specialised care and normal hair cycles. You save time, money, and needless anxiety when you know what questions to ask and which blood tests make sense.</p>
 
