@@ -2,15 +2,9 @@ import type { Metadata } from "next";
 import ChineseMethodClient from "@/components/ChineseMethodClient";
 
 export const metadata: Metadata = {
-  title: "Chinese Hair Transplant Method in Lahore | Hair Skill",
-  description: "Discover the high-density Chinese hair transplant method in Lahore. Combined with strategic PRP therapy, we ensure optimal regrowth at Hair Skill Clinic.",
-  keywords: [
-    "Chinese Hair Transplant Lahore",
-    "High Density Hair Transplant",
-    "Chinese FUE Method",
-    "Hair Transplant with PRP Lahore",
-    "Hair Skill Clinic Lahore"
-  ],
+  title: "Chinese Method Hair Transplant in Lahore | Hair Skill",
+  description: "Chinese method hair transplant in Lahore: how the high-density technique works, who it suits and how PRP supports regrowth. Book a consultation.",
+ 
   alternates: {
     canonical: "https://www.hairskill.com/hair-transplant/treatments/chinese-hair-transplant",
   },
