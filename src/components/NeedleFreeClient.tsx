@@ -178,7 +178,7 @@ export default function NeedleFreeClient() {
                   Preparing for Your Procedure to Minimize Pain
                 </h2>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
-                  While our technology does the heavy lifting in reducing your discomfort, there are physiological steps you can take to lower your pain perception even further. Preparing your body and mind before you arrive at our clinic in Lahore or Karachi can make a noticeable difference.
+                  While our technology does the heavy lifting in reducing your discomfort, there are physiological steps you can take to lower your pain perception even further. Preparing your body and mind before you arrive at our clinic in Lahore can make a noticeable difference.
                 </p>
                 <p className="text-black text-base md:text-lg leading-relaxed font-medium">
                   First, we strongly advise patients to restrict their caffeine intake for at least twenty-four to forty-eight hours before the surgery. Caffeine stimulates the central nervous system, increases blood pressure, and heightens nerve sensitivity. A highly caffeinated patient is statistically more likely to feel the acidic sting of the anesthetic medication.

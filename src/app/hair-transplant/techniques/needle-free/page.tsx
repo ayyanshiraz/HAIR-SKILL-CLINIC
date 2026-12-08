@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 const NeedleFreeClient = dynamic(() => import("../../../../components/NeedleFreeClient"));
 
 export const metadata: Metadata = {
-  title: "Needle-Free Hair Transplant in Lahore | Hair Skill | Hair Skill",
+  title: "Needle-Free Hair Transplant in Lahore | Hair Skill",
   description: "Get a needle-free hair transplant in Lahore with jet injection anesthesia for a more comfortable procedure at Hair Skill.",
   alternates: {
     canonical: "https://www.hairskill.com/hair-transplant/techniques/needle-free",
