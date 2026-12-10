@@ -78,9 +78,10 @@ export default async function SingleBlogPage({ params }: { params: Promise<{ slu
       { 
         "@type": "BlogPosting", 
         "@id": `${postUrl}#article`, 
-        headline: post.title, 
+        
         description: post.seoDescription,
         image: `${baseUrl}${post.previewImage}`, 
+        headline: post.title, 
         datePublished: iso, 
         dateModified: iso, 
         inLanguage: "en-PK",

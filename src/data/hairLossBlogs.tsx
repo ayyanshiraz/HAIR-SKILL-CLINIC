@@ -564,5 +564,139 @@ export const hairLossBlogs: BlogPost[] = [
         <p className="mb-2">Make an appointment for a private female consultation and scalp inspection at our Lahore clinic if you are experiencing persistent hair fall in women Lahore or have noticed a widening parting. We will listen to your complete medical history, advise you on reasonable laboratory testing, and create a customized plan based on your objectives.</p>
       </>
     )
+  },
+  {
+    id: 39,
+    slug: "alopecia-areata-treatment-lahore-patchy-hair-loss",
+    category: "hair-loss",
+    title: "Patchy Hair Loss in Lahore: Alopecia Areata vs Pattern Baldness vs Scarring Alopecia",
+    date: "December 10, 2026",
+    previewImage: "/blogs/39.webp",
+    summary: "Smooth bald spots, uneven thinning or a burning scalp? See how alopecia areata treatment in Lahore differs from pattern baldness and scarring hair loss.",
+    seoDescription: "Smooth bald spots, uneven thinning or a burning scalp? See how alopecia areata treatment in Lahore differs from pattern baldness and scarring hair loss.",
+    metaTitle: "Alopecia Areata Treatment in Lahore: Patchy Hair Loss Causes",
+    focusKeyword: "alopecia areata treatment in Lahore",
+    content: (
+      <>
+        <p className="mb-4 mt-2">You run your fingers through your hair and find a smooth, coin-sized spot where nothing grows. Or a relative mentions that your thinning looks uneven. The first reaction is almost always panic, followed by a long night of searching online. Here is the short answer: patchy loss usually has a different cause from ordinary pattern baldness, and that cause has to be identified before any treatment is chosen. Someone looking for alopecia areata treatment in Lahore needs a very different plan from a person with inherited thinning, and both differ from someone whose follicles are being permanently damaged. This guide explains the three main possibilities, how doctors separate them, and where surgery fits in, and where it does not.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">First Things First: Is the Loss Patchy, Diffuse or Receding?</h2>
+        <p className="mb-4">Before you search for alopecia areata treatment in Lahore or any other solution, look at the shape of the mouth. Stand under good light and take photos of the front, crown and back of your head.</p>
+        <p className="mb-4">Patchy loss means clear gaps with normal hair around them. Diffuse loss means the whole scalp looks thinner, with no obvious gaps. Receding loss means the hairline is moving backward, often alongside a thinning crown. Each shape points toward a different set of patchy hair loss causes, which is why a doctor asks about the pattern before anything else. Repeat the photos every few weeks. They show whether an area is filling in, holding steady or spreading, and that record is genuinely useful during a consultation.</p>
+        <p className="mb-4">It also helps to resist the urge to explain everything away. Hair loss gets blamed on shampoo, water, pollution or a stressful month at work, and sometimes those play a small part. Often they do not. A visible pattern is worth taking seriously, whatever the rumour mill says.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">Alopecia Areata</h2>
+        <p className="mb-4">Alopecia areata is a form of autoimmune hair loss. The immune system mistakenly targets hair follicles and switches off hair production, yet the follicle itself usually survives. That is why hair can sometimes return. It can start in childhood or adulthood, affects men and women alike, and sometimes runs in families.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">Signs and typical course: general description, no promises.</h3>
+        <p className="mb-4">The classic sign is one or more round bald patches on the scalp where the skin looks smooth and healthy. Some people feel a little tingling or itch beforehand, though plenty notice nothing until someone else points it out. Under magnification, doctors may find exclamation mark hairs, which are short, broken strands that taper toward the scalp. Beard, eyebrows and eyelashes can be involved as well.</p>
+        <p className="mb-4">The course differs a lot between individuals. Some patches fill in over several months without any help. Others appear, vanish and return years later, and a smaller group loses hair across much larger areas. No honest doctor can promise which path you will take. Knowing this up front keeps expectations realistic before any alopecia areata treatment in Lahore begins.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">Why treatment plans differ: refer to a dermatologist where needed.</h3>
+        <p className="mb-4">Because the condition is so unpredictable, there is no single approach. Age, the extent of loss, how long it has been going on, and whether it sits in a stable vs active disease phase all shape the options. Some patients need a dermatologist referral, since immune-related conditions call for medical management that a transplant clinic does not provide. Anyone researching alopecia areata treatment in Lahore should expect an examination and a diagnosis first, not an instant product or procedure. A trustworthy clinic will also say plainly when another specialist is the right next stop.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">Pattern Baldness vs Alopecia Areata: How to Tell the Difference</h2>
+        <p className="mb-4">The two get mixed up often, though they behave quite differently. Pattern baldness is inherited and hormone-driven. It develops slowly: the hairline recedes at the temples and the crown thins in men, while the parting widens in women. Hairs grow finer over the years before they stop growing altogether. You will not usually see sudden smooth circles.</p>
+        <p className="mb-4">Alopecia areata can appear within a few weeks, at any age, and its patches are not tied to the hairline. People who search for alopecia areata vs male pattern baldness online often end up more confused, because photos can look alike at first glance. A side-by-side view is easier to trust.</p>
+
+        <div className="overflow-x-auto my-5 bg-white shadow-md rounded-xl border border-gray-100">
+          <table className="w-full text-left border-collapse text-sm md:text-base">
+            <thead>
+              <tr className="bg-gray-50 border-b border-gray-200">
+                <th className="p-4 font-bold text-gray-800">Feature</th>
+                <th className="p-4 font-bold text-gray-800">Alopecia areata</th>
+                <th className="p-4 font-bold text-gray-800">Pattern baldness</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-gray-100 hover:bg-gray-50 transition-colors">
+                <td className="p-4 font-semibold text-gray-700">Onset</td>
+                <td className="p-4 text-gray-600">Often sudden</td>
+                <td className="p-4 text-gray-600">Gradual, over years</td>
+              </tr>
+              <tr className="border-b border-gray-100 hover:bg-gray-50 transition-colors">
+                <td className="p-4 font-semibold text-gray-700">Shape</td>
+                <td className="p-4 text-gray-600">Smooth, defined patches</td>
+                <td className="p-4 text-gray-600">Receding hairline, thin crown or parting</td>
+              </tr>
+              <tr className="border-b border-gray-100 hover:bg-gray-50 transition-colors">
+                <td className="p-4 font-semibold text-gray-700">Hair at the edge</td>
+                <td className="p-4 text-gray-600">Short, broken hairs</td>
+                <td className="p-4 text-gray-600">Fine, shrinking hairs</td>
+              </tr>
+              <tr className="border-b border-gray-100 hover:bg-gray-50 transition-colors">
+                <td className="p-4 font-semibold text-gray-700">Cause</td>
+                <td className="p-4 text-gray-600">Immune-related</td>
+                <td className="p-4 text-gray-600">Genetic and hormonal</td>
+              </tr>
+              <tr className="hover:bg-gray-50 transition-colors">
+                <td className="p-4 font-semibold text-gray-700">Course</td>
+                <td className="p-4 text-gray-600">Unpredictable</td>
+                <td className="p-4 text-gray-600">Slowly progressive</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p className="mb-4">It is also possible to have both at once, which is another reason self-diagnosis is unreliable. If your thinning fits the inherited type, our guide to <a href="/blogs/male-pattern-baldness-treatment-lahore" className="text-[#772424] font-semibold hover:underline">male pattern baldness</a> covers that route in detail. Either way, choosing alopecia areata treatment in Lahore only makes sense once the diagnosis is confirmed.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">Scarring (Cicatricial) Alopecia</h2>
+        <p className="mb-4">Also known as cicatricial alopecia, this group of conditions is less common but more urgent. Inflammation around the follicle destroys it, and scar tissue takes its place, so hair cannot grow back from those spots. Early detection matters because treatment focuses on calming the process before more follicles are lost. That is why scarring alopecia should never be dismissed as "just stress." A plan built for alopecia areata treatment in Lahore will not help follicles that are already scarred, so the distinction matters.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">Warning signs: pain, itch, redness, shiny scalp.</h3>
+        <ul className="list-disc pl-5 mb-4 text-gray-700 space-y-2">
+          <li>Pain, burning or tenderness on the scalp</li>
+          <li>Persistent itching</li>
+          <li>Redness, scaling or pus-filled bumps, all signs of scalp inflammation</li>
+          <li>Shiny, smooth skin with no visible follicle openings</li>
+          <li>Patches that keep enlarging</li>
+        </ul>
+        <p className="mb-4">Any of these deserves a prompt check rather than a wait-and-see approach.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">How a Hair Specialist Examines Your Scalp: trichoscopy and when further tests are advised.</h2>
+        <p className="mb-4">Whichever hair loss specialist Lahore patients choose, the first appointment should be thorough rather than rushed. Expect questions about family history, recent illness, medicines, diet and stress, followed by a gentle hair pull test.</p>
+        <p className="mb-4">The key tool is trichoscopy, a painless magnified look at the scalp that shows follicle openings, broken hairs and redness. It often clarifies things within minutes. If doubt remains, especially when scarring is suspected, the doctor may advise a scalp biopsy, where a tiny skin sample is examined in a laboratory. Blood tests for thyroid function, iron or vitamin levels may be suggested too, since those problems can affect hair as well.</p>
+        <p className="mb-4">This examination is the real starting point of alopecia areata treatment in Lahore, because the diagnosis decides everything that follows. Clear explanations at each step are what you should expect from any hair loss specialist Lahore offers.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">Can You Get a Hair Transplant With Patchy Hair Loss?</h2>
+        <p className="mb-4">Sometimes, but rarely as a first move. A transplant relocates healthy follicles from the back of the scalp. It does not stop an immune attack or switch off inflammation, so if the underlying condition is still active, new grafts may be affected too.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">Why stability matters: doctor-reviewed candidacy explanation.</h3>
+        <p className="mb-4">Hair transplant candidacy depends on three things: the diagnosis, whether the condition has stayed quiet for long enough, and how much healthy donor hair is available. Pattern baldness produces the clearest candidates once the loss settles into a predictable shape. With alopecia areata, surgery is usually not advised, because the course is unpredictable and a procedure does not treat the cause. Patients who hope to combine alopecia areata treatment in Lahore with surgery should be ready to hear an honest "not now." Clinics that provide alopecia areata treatment in Lahore with integrity will say so openly. For scarring hair loss, doctors consider surgery only after long-term inactivity is confirmed, and carefully even then.</p>
+        <p className="mb-4">Any regrowth in untreated patches should be reported to your doctor, since it changes the picture. Whatever the diagnosis, check clinic standards using our guide to <a href="/blogs/is-hair-transplant-safe-lahore" className="text-[#772424] font-semibold hover:underline">hair transplant safety checks</a> before booking anything.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">What to Do If You Notice a Bald Patch</h2>
+        <ol className="list-decimal pl-5 mb-4 text-gray-700 space-y-2">
+          <li>If you spot round bald patches on the scalp, stay calm and resist the urge to pick at or scrub the area.</li>
+          <li>Photograph it now, then again in two to three weeks.</li>
+          <li>Note when you first spotted it, plus any recent illness, stress, new medicines or family history. These details help narrow down the patchy hair loss causes.</li>
+          <li>Skip unproven oils, harsh treatments and online "cures."</li>
+          <li>Book a scalp assessment early. Searching for alopecia areata treatment in Lahore is a fine start, but get examined before committing to any plan.</li>
+          <li>Do not wait if the scalp is painful, burning or inflamed.</li>
+        </ol>
+        <p className="mb-4">The sooner a cause is named, the more options stay open, including alopecia areata treatment in Lahore if that turns out to be the diagnosis.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">Frequently Asked Questions</h2>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">1. Is alopecia areata permanent?</h3>
+        <p className="mb-4">Not usually. The follicles generally stay alive, so hair may return, though the condition can come back later. Many people asking about alopecia areata treatment in Lahore want a guarantee, but doctors can only describe what is likely in your own case.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">2. Can a hair transplant treat alopecia areata?</h3>
+        <p className="mb-4">No. A transplant does not address the immune cause, and results would be uncertain. Proper alopecia areata treatment in Lahore is guided by a dermatologist, not by surgery.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">3. How do I know if my hair loss is scarring?</h3>
+        <p className="mb-4">Watch for pain, burning, redness or a shiny scalp with no visible follicle openings. Only an examination can confirm it, sometimes with a biopsy. The answer changes the plan, because scarring hair loss is not managed the way alopecia areata treatment in Lahore would manage a non-scarring patch.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">4. Can stress cause round bald patches?</h3>
+        <p className="mb-4">Stress may trigger or worsen some episodes, but it is seldom the whole story. Immune and genetic factors matter too, so a doctor should confirm the cause rather than assuming. Anyone weighing alopecia areata treatment in Lahore should mention recent stress during the visit.</p>
+
+        <h3 className="text-lg md:text-xl font-bold mt-5 mb-2">5. Which doctor should I see for patchy hair loss in Lahore?</h3>
+        <p className="mb-4">Start with a specialist who offers trichoscopy and will refer you onward when needed. A good clinic for alopecia areata treatment in Lahore will be comfortable involving a dermatologist.</p>
+
+        <h2 className="text-xl md:text-2xl font-bold mt-8 mb-2">Conclusion: Get Your Scalp Checked Early</h2>
+        <p className="mb-4">A bald patch is alarming, but it is also information. Round patches, gradual thinning and painful scarring each tell a different story, and treating them as the same problem wastes time. Early assessment protects the follicles you still have, and it tells you honestly whether a transplant is realistic or whether alopecia areata treatment in Lahore or another route should come first.</p>
+        <p className="mb-2">If you are ready for answers, book a <a href="/doctors/dr-mansoor-ahmad" className="text-[#772424] font-semibold hover:underline">consultation with Dr. Mansoor Ahmad</a>. Choosing the right alopecia areata treatment in Lahore begins with knowing what is actually happening on your scalp, and the first step is always a proper examination. Where your condition falls outside the scope of transplant surgery, you will be referred to the right specialist. A visit to a hair loss specialist Lahore residents trust costs little compared with months of guessing.</p>
+      </>
+    )
   }
 ];
